@@ -8,6 +8,269 @@
  },
  "episodes": [
   {
+   "ep": "08",
+   "slug": "google-ai-clicks-search-console",
+   "publish_at": "2026-12-11T08:00:00-08:00",
+   "title": "Google now shows the clicks from its AI answers. Its own stat: only half of sites do better there.",
+   "cover": "/assets/receipts/ep08/cover.webp",
+   "receipts": [
+    {
+     "text": "Starting Dec 1, 2026, sites globally can see clicks and click-through rates from Search AI features (AI Overviews and AI Mode), alongside impressions, in Search Console",
+     "source": "Google, The Keyword: 'Build your audience and measure performance with new Search updates' (Mrinalini Loew), Dec 1, 2026",
+     "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights"
+    },
+    {
+     "text": "Search Console's generative AI performance reports previously showed only impressions; 'Starting today, we are adding clicks and average CTR to both reports'; the reports were introduced earlier in 2026 (June 2026 Search Central post)",
+     "source": "Google Search Central Blog (Moshe Samet, Hillel Maoz), Dec 1, 2026; June 2026 post 'Introducing Search Generative AI performance reports in Search Console'",
+     "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
+    },
+    {
+     "text": "Among sites that get daily impressions in Search AI features, 50% see a higher click-through rate from those features than from Search overall",
+     "source": "Google, The Keyword, Dec 1, 2026",
+     "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights"
+    },
+    {
+     "text": "'Nearly a third of the clicks from Search AI features take people to a site they haven't visited from Search in the past year'; AI features send 'billions of clicks to the web every week'",
+     "source": "Google, The Keyword, Dec 1, 2026",
+     "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights"
+    },
+    {
+     "text": "Favorites combines Preferred Sources in Search and Follows in Discover; 'Usage of Preferred Sources has grown more than 7x this year, and people are 2x more likely to click through to these sites'; the preference applies across Top Stories, AI features in Search and Discover",
+     "source": "Google, The Keyword, Dec 1, 2026",
+     "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights"
+    }
+   ],
+   "links": {
+    "youtube": "https://www.youtube.com/shorts/9SVftZtW4nQ",
+    "tiktok": null
+   }
+  },
+  {
+   "ep": "07",
+   "slug": "instagram-ai-labels",
+   "publish_at": "2026-12-09T08:00:00-08:00",
+   "title": "Instagram now cuts the reach of unlabeled realistic AI. The label itself costs nothing.",
+   "cover": "/assets/receipts/ep07/cover.webp",
+   "receipts": [
+    {
+     "text": "Starting Dec 2, 2026, unlabeled realistic AI content on Instagram is ineligible for recommendations until the creator adds an AI label; profiles that repeatedly share unlabeled AI content may become ineligible for recommendations; creators are notified and can add a label or request a review",
+     "source": "Instagram Creators blog, 'Evolving our approach to labeling AI-generated content', Dec 2, 2026",
+     "url": "https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content"
+    },
+    {
+     "text": "Meta's test: 'if someone could reasonably mistake AI-generated content for a real photo, video, or audio recording, it needs a label'; realistic AI content now includes photorealistic images in addition to photorealistic video and realistic-sounding audio",
+     "source": "Instagram Creators blog (quote as reported by MacRumors/The Verge)",
+     "url": "https://www.macrumors.com/2026/12/02/instagram-cracking-down-ai-content-labeling/"
+    },
+    {
+     "text": "Exempt: content with only minor AI edits and clearly stylized content such as cartoons or animation",
+     "source": "Instagram Creators blog; TechCrunch",
+     "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+    },
+    {
+     "text": "'Instagram does not penalize content on the basis of an AI label'; labels are 'neutral and informational'",
+     "source": "Instagram Creators blog",
+     "url": "https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content"
+    },
+    {
+     "text": "'Our technology also isn't perfect. It can make mistakes, and it can miss content that should be labeled.'",
+     "source": "Instagram Creators blog",
+     "url": "https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content"
+    },
+    {
+     "text": "Feb 6, 2024: Meta said it would require people to disclose photorealistic video or realistic-sounding audio that was digitally created or altered, and 'may apply penalties if they fail to do so'",
+     "source": "Meta Newsroom, 'Labeling AI-Generated Images on Facebook, Instagram and Threads' (Nick Clegg), Feb 6, 2024",
+     "url": "https://about.fb.com/news/2024/02/labeling-ai-generated-images-on-facebook-instagram/"
+    },
+    {
+     "text": "1,030 days from Feb 6, 2024 to Dec 2, 2026 (our arithmetic from the two dated Meta/Instagram posts)",
+     "source": "Calculated",
+     "url": "https://about.fb.com/news/2024/02/labeling-ai-generated-images-on-facebook-instagram/"
+    }
+   ],
+   "links": {
+    "youtube": "https://www.youtube.com/shorts/Zc4NLs57psE",
+    "tiktok": null
+   }
+  },
+  {
+   "ep": "06",
+   "slug": "foxconn-whitearmor-breach",
+   "publish_at": "2026-12-07T08:00:00-08:00",
+   "title": "Hackers want $15 million from Foxconn. Foxconn says nothing was locked.",
+   "cover": "/assets/receipts/ep06/cover.webp",
+   "receipts": [
+    {
+     "text": "Foxconn (Hon Hai) confirmed a security breach after WhiteArmor claimed it stole 55 GB of data and demanded a $15 million ransom in Bitcoin",
+     "source": "BleepingComputer, Dec 2, 2026 (Foxconn statement to BleepingComputer)",
+     "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+    },
+    {
+     "text": "Hon Hai filed 'Statement on Cyberattack on Certain Group Systems' (RNS 6418F, released 12:40:55 on Dec 2, 2026); the filing says certain group information systems were subjected to a cyberattack and that WhiteArmor claimed on the dark web to have obtained 55 GB",
+     "source": "London Stock Exchange RNS listing (title/date verified); filing wording as quoted by BreachNews",
+     "url": "https://www.londonstockexchange.com/en/news/article/HHPD/statement-on-cyberattack-on-certain-group-systems/0fd2-46-22-0b-29-4516a5"
+    },
+    {
+     "text": "In a Nov 29 post on its dark web leak site, WhiteArmor claimed 30,120 files including recruitment and employee records with Chinese national ID numbers, phone numbers and home addresses; it threatens to release the data on Dec 19",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+    },
+    {
+     "text": "Foxconn says no malicious encryption of host systems was detected; IT services run normally; it secured the compromised servers and patched the relevant vulnerabilities; operations normal with no material impact on finances or business; it did not confirm the types or volume of data stolen",
+     "source": "BleepingComputer (Foxconn statement); Cybersecurity Dive (Foxconn spokesperson)",
+     "url": "https://www.cybersecuritydive.com/news/foxconn-cyberattack-threat-actor-breach-claim/876277/"
+    },
+    {
+     "text": "Foxconn assembles devices for Apple and other tech firms and makes AI servers",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+    },
+    {
+     "text": "Earlier in 2026, Hon Hai confirmed a cyberattack on some of its North American facilities (Nitrogen ransomware group claimed 8 TB; claim unverified)",
+     "source": "Taipei Times, May 14, 2026",
+     "url": "https://www.taipeitimes.com/News/biz/archives/2026/05/14/2003857285"
+    }
+   ],
+   "links": {
+    "youtube": "https://www.youtube.com/shorts/oXyqIYpAJg8",
+    "tiktok": null
+   }
+  },
+  {
+   "ep": "05",
+   "slug": "microsoft-code-red",
+   "publish_at": "2026-12-04T08:00:00-08:00",
+   "title": "Microsoft declared a Code Red after its 365 outage. The new target: one hour.",
+   "cover": "/assets/receipts/ep05/cover.webp",
+   "receipts": [
+    {
+     "text": "Microsoft declared an internal 'Code Red' after the Nov 12-13, 2026 outage (about 24 hours) that hit Exchange Online, Outlook, Teams and Copilot, per internal memos reviewed by Reuters; M365 Core president Jason Henderson: 'Code Red means that this is the highest priority work for our team'",
+     "source": "Reuters (via Investing.com), Nov 24, 2026; Business Recorder (Reuters copy)",
+     "url": "https://www.investing.com/news/stock-market-news/microsoft-declares-internal-code-red-after-historic-24hour-outage--reuters-5048793"
+    },
+    {
+     "text": "Reuters reports the memo describes the outage as the most customer-impacting incident in the history of Exchange Online (paraphrase, not a direct quote)",
+     "source": "Reuters via Investing.com and Business Recorder",
+     "url": "https://www.brecorder.com/news/40450537/microsoft-declares-code-red-after-historic-outage-internal-memos-show"
+    },
+    {
+     "text": "CVP Amanda Silver's memo: engineers worked through a 'fog of war', exchanging more than 11,000 messages across 11 Teams chats",
+     "source": "Reuters via Investing.com; Business Recorder; The Next Web; Computing",
+     "url": "https://www.investing.com/news/stock-market-news/microsoft-declares-internal-code-red-after-historic-24hour-outage--reuters-5048793"
+    },
+    {
+     "text": "Target of worldwide resolution of future outages within one hour; daily meetings with the Substrate leadership team; plans to deploy AI agents to speed diagnosis",
+     "source": "Reuters via Investing.com; Business Recorder; The Next Web; Computing",
+     "url": "https://thenextweb.com/news/microsoft-code-red-exchange-online-outage-memos-reuters"
+    },
+    {
+     "text": "In a separate memo earlier this month, Henderson wrote that in a separate recent incident 'an urgent production fix took five to six days to reach worldwide saturation'; 'For our most urgent security issues, we need to get from detection to safe worldwide deployment in an hour'; 'we aren't there yet'",
+     "source": "Business Recorder (Reuters copy), Nov 24, 2026",
+     "url": "https://www.brecorder.com/news/40450537/microsoft-declares-code-red-after-historic-outage-internal-memos-show"
+    },
+    {
+     "text": "None of the four reports gives a deadline for meeting either one-hour target",
+     "source": "Checked: Investing.com (Reuters), Business Recorder, The Next Web, Computing",
+     "url": "https://www.computing.co.uk/news/2026/microsoft-targets-one-hour-recovery-after-disastrous-m365-failure"
+    },
+    {
+     "text": "The one-hour figures are internal goals from memos reported by Reuters; none of the reports describes a public commitment or service-level guarantee",
+     "source": "Reuters via Investing.com; Business Recorder; The Next Web; Computing",
+     "url": "https://www.investing.com/news/stock-market-news/microsoft-declares-internal-code-red-after-historic-24hour-outage--reuters-5048793"
+    }
+   ],
+   "links": {
+    "youtube": "https://www.youtube.com/shorts/SHHPkUidxY4",
+    "tiktok": "https://www.tiktok.com/@hicksnewmedia/video/7715479694577028365"
+   }
+  },
+  {
+   "ep": "04",
+   "slug": "dell-q3-fy27",
+   "publish_at": "2026-12-02T08:00:00-08:00",
+   "title": "Dell more than doubled its quarter. PCs had almost nothing to do with it.",
+   "cover": "/assets/receipts/ep04/cover.webp",
+   "receipts": [
+    {
+     "text": "Q3 FY27 (quarter ended Oct 30, 2026) revenue $54.9B ($54,937M), up 103% from $27.0B ($27,005M)",
+     "source": "Dell Technologies Q3 FY27 earnings release (Form 8-K Ex. 99.1), Nov 24, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm"
+    },
+    {
+     "text": "FY27 revenue guidance raised to $202.0B (from $192.0B), up 78%",
+     "source": "Dell Q3 FY27 release",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm"
+    },
+    {
+     "text": "ISG: AI-Optimized Servers $22,031M (+291%), Traditional Servers and Networking $15,013M (+235%), Storage $4,930M (+24%)",
+     "source": "Dell Q3 FY27 release, segment table",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm"
+    },
+    {
+     "text": "ISG operating income $7,118M = 91% of total reportable segment operating income; CSG $704M = 9%",
+     "source": "Dell Q3 FY27 release, segment table",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm"
+    },
+    {
+     "text": "CSG (PC business) revenue $12,886M, up 3%; within it, Commercial $11,300M (+6%) and Consumer $1,586M (down 15%)",
+     "source": "Dell Q3 FY27 release, segment table",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm"
+    },
+    {
+     "text": "Jeff Clarke: 'We ended the quarter with a record $132.3 billion AI backlog after booking $60.2 billion of orders' and 'We are now a different company, with Infrastructure Solutions Group (ISG) driving the vast majority of our profit and growth'",
+     "source": "Dell Q3 FY27 release, Jeff Clarke quote",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm"
+    }
+   ],
+   "links": {
+    "youtube": "https://www.youtube.com/shorts/O54kl4jrtW0",
+    "tiktok": null
+   }
+  },
+  {
+   "ep": "03",
+   "slug": "nvidia-huang-reinstated",
+   "publish_at": "2026-11-30T08:00:00-08:00",
+   "title": "Nvidia's board said it had no plans to bring Jensen Huang back. Six days later, it did.",
+   "cover": "/assets/receipts/ep03/cover.webp",
+   "receipts": [
+    {
+     "text": "Nvidia's board accepted Jensen Huang's resignation as President, CEO and director on Nov 11, 2026, effective immediately; CFO Colette Kress named interim CEO (announced Nov 12)",
+     "source": "NVIDIA Form 8-K (event date Nov 11, 2026) and CEO transition release (Nov 12, 2026)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvda-20261111.htm"
+    },
+    {
+     "text": "On the Nov 17 earnings call, board chair Harvey Jones said the board 'does not intend to reinstate Jensen as CEO'",
+     "source": "NPR (via NHPR), Nov 17, 2026",
+     "url": "https://www.nhpr.org/2026-11-17/nvidia-board-says-it-does-not-intend-to-reinstate-jensen-huang-as-ceo"
+    },
+    {
+     "text": "Nov 23, 2026: the board voted unanimously to reinstate Huang as President, CEO and director, effective immediately, after 'a series of discussions and meetings' with him; among its reasons it cites input from 'senior levels of the United States government' and says it is confident his reinstatement 'poses no national security risk'; the committee formed after 'recent reporting that Mr. Huang has been the target of a foreign intelligence effort' will see its investigation 'proceed to conclusion'; Nvidia is searching for a new Chief Compliance Officer",
+     "source": "NVIDIA press release, Nov 23, 2026 (SEC exhibit)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"
+    },
+    {
+     "text": "Nvidia shares rose more than 30% on Nov 23 (up as much as 36% intraday, closing about 31% higher)",
+     "source": "The National, Nov 23, 2026; Yahoo Finance live coverage, Nov 23, 2026 ('soared more than 30% Monday morning')",
+     "url": "https://www.thenationalnews.com/business/markets/2026/11/23/nvidia-shares-nasdaq-sp-500-djia/"
+    },
+    {
+     "text": "Huang still scheduled for a transcribed, closed-door interview with three House committees (Intelligence, Foreign Affairs, Select Committee on China) on Dec 1, and the Senate Banking Committee on Dec 3, after his reinstatement",
+     "source": "CBS News (updated Nov 23, 2026); The National (Nov 29, 2026)",
+     "url": "https://www.cbsnews.com/news/jensen-huang-congress-reinstatement-nvidia/"
+    },
+    {
+     "text": "12 days between resignation (Nov 11) and reinstatement (Nov 23); 6 days between the board chair's Nov 17 statement and the Nov 23 vote",
+     "source": "Derived from the dates in the NVIDIA filings and NPR above",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"
+    }
+   ],
+   "links": {
+    "youtube": "https://www.youtube.com/shorts/UwY7-x8QL34",
+    "tiktok": null
+   }
+  },
+  {
    "ep": "02",
    "slug": "microsoft-365-outage",
    "publish_at": "2026-11-25T08:00:00-08:00",

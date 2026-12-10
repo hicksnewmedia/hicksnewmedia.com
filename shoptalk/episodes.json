@@ -71,6 +71,191 @@
  ],
  "episodes": [
   {
+   "number": 3,
+   "slug": "ep-03",
+   "publish_at": "2026-12-08T10:00:00-08:00",
+   "title": "Label It or Lose It",
+   "dek": "Instagram now keeps realistic AI posts out of recommendations unless they carry an AI label. The shop explains who really owns your reach.",
+   "beat": "Creator economy & media",
+   "tiles": [
+    {
+     "src": "/assets/shoptalk/ep03/tile-01.webp",
+     "alt": "Dre proudly holds his phone up in the middle of the barbershop while Keys looks up from her laptop on the bench with one eyebrow raised and Unc pauses behind a barber chair, clippers in hand. Dre: My AI model page 'bout to go viral. She look so real, nobody can tell! Keys: Did you label her? Title: Label It or Lose It."
+    },
+    {
+     "src": "/assets/shoptalk/ep03/tile-02.webp",
+     "alt": "Scoop calmly holds out his tablet, its screen showing a dimmed photo with a warning symbol, while Dre leans back in shock with his phone in hand. Scoop: Instagram changed the rules Dec. 2. Realistic AI with no label won't get recommended to new people. Dre: New people is my whole plan!"
+    },
+    {
+     "src": "/assets/shoptalk/ep03/tile-03.webp",
+     "alt": "Keys, seated in a barber chair, turns her laptop to show a grid of photo tiles fading to grey while Dre clutches his head in disbelief. Keys: Keep posting it unlabeled, and your whole profile can stop getting recommended. Dre: My WHOLE page?!"
+    },
+    {
+     "src": "/assets/shoptalk/ep03/tile-04.webp",
+     "alt": "Keys points a finger up as she explains, laptop under her arm, while Unc peers through his reading glasses at a newspaper comics page and chuckles. Keys: Cartoons and small touch-ups don't need it. If it could pass for a real photo, it does. Unc: So the funny pages are safe."
+    },
+    {
+     "src": "/assets/shoptalk/ep03/tile-05.webp",
+     "alt": "Unc rests a hand on the back of an empty barber chair like a landlord while Dre lowers his phone as the point sinks in. Unc: You rent that chair from me, right? My shop, my rules. Dre: ...So Instagram is the landlord."
+    },
+    {
+     "src": "/assets/shoptalk/ep03/tile-06.webp",
+     "alt": "Miss Pearl looks over her cat-eye glasses with a dry smile as Dre sheepishly taps his phone and Scoop nods approvingly, tablet under his arm. Miss Pearl: Baby, sit down. Telling the truth was always free. Dre: Fine. I'll label her. Scoop: No hype. Just the facts."
+    },
+    {
+     "src": "/assets/shoptalk/ep03/tile-07.webp",
+     "alt": "SHOP TALK end card with Scoop's portrait and the cast. Sources and the full breakdown at hicksnewmedia.com/shoptalk. Shop the merch at merch.hicksnewmedia.com."
+    }
+   ],
+   "facts": [
+    "On Dec. 2, 2026, Instagram said realistic AI-generated photos, videos and audio need an AI label.",
+    "Unlabeled realistic AI content is not eligible to be recommended to new audiences.",
+    "Profiles that repeatedly post unlabeled realistic AI content can have the whole profile made ineligible for recommendations.",
+    "Clearly stylized content such as cartoons, and minor AI edits, don't need a label, and Instagram says the label itself doesn't reduce reach.",
+    "Creators are notified when content loses eligibility and can restore it by adding the label or requesting a review."
+   ],
+   "why": "Recommendations are how new people find a creator, and Instagram controls them. A post you can't get recommended reaches only the people who already follow you. The rule is simple: if it could pass for real, label it, because your reach is rented on the platform's terms.",
+   "sources": [
+    {
+     "label": "Instagram Creators: Evolving our approach to labeling AI-generated content (Dec 2, 2026)",
+     "url": "https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content"
+    },
+    {
+     "label": "TechCrunch: Instagram cracks down on undisclosed realistic AI-generated content (Dec 2, 2026)",
+     "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+    },
+    {
+     "label": "Digital Trends: Instagram makes unlabeled AI posts ineligible for recommendations (Dec 2, 2026)",
+     "url": "https://www.digitaltrends.com/social-media/instagram-unlabeled-ai-posts-recommendations/"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "slug": "wknd-02",
+   "edition": "weekend",
+   "publish_at": "2026-12-05T09:00:00-08:00",
+   "title": "Waiting Won't Save You",
+   "dek": "AI data centers are buying up the memory chips inside your phone and laptop, and prices are climbing. The shop asks: buy now or wait?",
+   "beat": "Should you buy it? Prices, deals, upgrade timing",
+   "tiles": [
+    {
+     "src": "/assets/shoptalk/wknd02/tile-01.webp",
+     "alt": "Dre holds up his phone in the middle of the barbershop while Keys looks up from her laptop on the bench and Unc, clippers in hand, raises an eyebrow. Dre: Y'all said wait. So I'm waiting on a new laptop. Keys: Bad week to wait, Dre. Title: Waiting Won't Save You."
+    },
+    {
+     "src": "/assets/shoptalk/wknd02/tile-02.webp",
+     "alt": "Keys turns her sticker-covered laptop toward Dre, its screen showing a line climbing upward, while Dre leans in, confused. Keys: AI data centers are buying up the memory chips that go in your phone. Dre: ...And that's my problem? Fact: IDC expects memory prices to rise another 20–30% this quarter and doesn't see them settling before the second half of 2028."
+    },
+    {
+     "src": "/assets/shoptalk/wknd02/tile-03.webp",
+     "alt": "Scoop, tablet at his side, explains with an open hand while Dre, phone lowered, looks worried. Scoop: It is. Less memory for us means higher prices on every phone and laptop. Fact: IDC forecasts the average smartphone price up 28.7% this year to $586, then to $682 in 2027."
+    },
+    {
+     "src": "/assets/shoptalk/wknd02/tile-04.webp",
+     "alt": "Unc leans on his empty barber chair, clippers in one hand, pointing a knowing finger at the reader. Unc: Follow the money. Chipmakers sell to whoever pays most, and right now that ain't you. Fact: IDC sees PC shipments falling 13.9% this year, with average PC prices up another 15.7% in 2027."
+    },
+    {
+     "src": "/assets/shoptalk/wknd02/tile-05.webp",
+     "alt": "Dre holds up his old phone with a cracked screen while Scoop, tablet under his arm, gives him an honest, sympathetic nod. Dre: So when do prices come back down? Scoop: Not soon. If you need it, the forecasters say buy it now. Fact: IDC's advice: \"If you are planning to buy a smartphone, do your holiday shopping now.\" It calls this quarter perhaps the last best chance at a budget laptop."
+    },
+    {
+     "src": "/assets/shoptalk/wknd02/tile-06.webp",
+     "alt": "Miss Pearl looks over her cat-eye glasses at Dre from her chair, newspaper in her lap, while Dre grins sheepishly and nods. Miss Pearl: Baby, sit down. Need it? Buy it. Just want it? Keep your money. Dre: Yes ma'am. Fact: Cop what you need now, and still check its price history. IDC expects phone and PC prices to keep climbing through 2027."
+    },
+    {
+     "src": "/assets/shoptalk/wknd02/tile-07.webp",
+     "alt": "SHOP TALK Weekend Edition end card with Scoop's portrait and the cast. The tech in your hands, from the barbershop. Sources and the full breakdown at hicksnewmedia.com/shoptalk. New every Saturday. Shop the merch at merch.hicksnewmedia.com."
+    }
+   ],
+   "facts": [
+    "Research firm IDC said on Dec. 2, 2026, that memory chip prices should rise another 20% to 30% this quarter as AI data centers soak up supply.",
+    "IDC does not expect memory prices to stabilize before the second half of 2028 at the earliest.",
+    "IDC forecasts the average smartphone price will rise 28.7% in 2026 to $586, then to $682 in 2027.",
+    "IDC expects PC shipments to fall 13.9% in 2026 and average PC prices to climb another 15.7% in 2027.",
+    "IDC's own advice: if you are planning to buy a smartphone, do your holiday shopping now."
+   ],
+   "why": "Waiting for a sale works when supply is plentiful. When the parts inside your devices are being bought up by AI data centers, prices tend to keep rising, so the patient buyer can end up paying more. The question is not when it gets cheaper, it is whether you need it.",
+   "sources": [
+    {
+     "label": "IDC: Smartphones and PCs forecast to drop by double digits in 2027 (Dec 2, 2026)",
+     "url": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027/"
+    },
+    {
+     "label": "The Register: PC and phone buyers face another two years of memory misery (Dec 3, 2026)",
+     "url": "https://theregister.com/personal-tech/2026/12/03/pc-and-phone-buyers-face-another-two-years-of-memory-misery/5314342"
+    },
+    {
+     "label": "Android Authority: Your next phone could be 30% pricier in 2027 due to the RAM crisis (Dec 3, 2026)",
+     "url": "https://www.androidauthority.com/idc-report-smartphone-pc-shipments-2027-ram-crisis-3742430/"
+    }
+   ],
+   "verdict": {
+    "call": "COP",
+    "text": "Cop it if you need a new phone or laptop: IDC expects prices to keep rising through 2027. Check the item's price history first, and skip upgrades you only want."
+   }
+  },
+  {
+   "number": 2,
+   "slug": "ep-02",
+   "publish_at": "2026-12-01T10:00:00-08:00",
+   "title": "The $132 Billion IOU",
+   "dek": "Dell doubled its sales and stacked up a record $132.3 billion in AI orders it hasn't delivered yet.",
+   "beat": "Big Tech earnings & deals",
+   "tiles": [
+    {
+     "src": "/assets/shoptalk/ep02/tile-01.webp",
+     "alt": "Dre rushes through the barbershop's front door holding his phone up high while Scoop, tablet at his side, raises a calm hand. Dre: Scoop! Dell got $132 billion sitting in the back! Where's the vault? Scoop: That's not cash, young man. That's a waiting list. Title: The $132 Billion IOU."
+    },
+    {
+     "src": "/assets/shoptalk/ep02/tile-02.webp",
+     "alt": "Scoop holds out his tablet showing a glowing bar chart that doubles in height while Unc, clippers in hand, gapes in shock. Scoop: First, the real money. Dell did $54.9 billion in one quarter. Unc: That's double last year!"
+    },
+    {
+     "src": "/assets/shoptalk/ep02/tile-03.webp",
+     "alt": "Keys sits in a barber chair with her sticker-covered laptop showing glowing server racks while Dre leans over her shoulder, wide-eyed. Keys: And in those same three months, customers ordered $60.2 billion in AI servers. Dre: So they rich rich."
+    },
+    {
+     "src": "/assets/shoptalk/ep02/tile-04.webp",
+     "alt": "Unc wags a skeptical finger while Scoop nods and points to his tablet, which shows a long line of unmarked shipping crates waiting on a dock. Unc: Hold on. Ordered ain't paid. Scoop: Exactly. That pile is the backlog: sold, but not delivered yet."
+    },
+    {
+     "src": "/assets/shoptalk/ep02/tile-05.webp",
+     "alt": "Keys holds up a closed, sticker-covered laptop with a wry look while Unc strokes his beard and nods. Keys: Meanwhile, the regular laptops? Consumer sales went down 15%. Unc: Follow the money. It all went to the AI side."
+    },
+    {
+     "src": "/assets/shoptalk/ep02/tile-06.webp",
+     "alt": "Unc proudly taps a thick appointment book beside an empty barber chair while Miss Pearl peers over her cat-eye glasses with a dry smile. Unc: Shoot, I got twelve heads booked Saturday. I'm rich too! Miss Pearl: Baby, sit down. A booking ain't a deposit till that chair turns."
+    },
+    {
+     "src": "/assets/shoptalk/ep02/tile-07.webp",
+     "alt": "SHOP TALK end card with Scoop's portrait and the cast. Sources and the full breakdown at hicksnewmedia.com/shoptalk. Shop the merch at merch.hicksnewmedia.com."
+    }
+   ],
+   "facts": [
+    "Dell reported record third-quarter fiscal 2027 revenue of $54.9 billion on Nov. 24, 2026, up 103% from a year earlier.",
+    "Customers booked $60.2 billion of AI orders with Dell during the quarter.",
+    "Dell ended the quarter with a record AI backlog of $132.3 billion: orders taken but not yet delivered or counted as revenue.",
+    "Consumer PC revenue fell 15% from a year earlier.",
+    "Dell raised its full-year fiscal 2027 revenue forecast to $202.0 billion, up 78%."
+   ],
+   "why": "A backlog is a promise, not a paycheck. Revenue only shows up when the servers ship and the customer pays, so a record backlog tells you about demand, while the speed it turns into shipments tells you about the business. Not financial advice.",
+   "sources": [
+    {
+     "label": "Dell Technologies Q3 FY27 results, SEC 8-K Exhibit 99.1, Nov 24, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm"
+    },
+    {
+     "label": "Yahoo Finance: Dell handily tops estimates, lifts sales and profit guidance (Nov 24, 2026)",
+     "url": "https://finance.yahoo.com/technology/ai/article/dell-handily-tops-estimates-lifts-sales-and-profit-guidance-212145887.html"
+    },
+    {
+     "label": "Dell investor relations: Q3 FY27 8-K exhibit",
+     "url": "https://investors.delltechnologies.com/sec-filings/all-sec-filings/content/0001571996-26-000050/exhibit991earnings8kq3fy27.htm"
+    }
+   ]
+  },
+  {
    "number": 1,
    "slug": "ep-01",
    "publish_at": "2026-11-24T10:00:00-08:00",
