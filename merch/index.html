@@ -1196,7 +1196,7 @@
       document.getElementById('reload').addEventListener('click', function () { location.reload(); });
     }
 
-    // The shelves come live from the shop (about a minute behind Fourthwall).
+    // The shelves come live from the shop (1 to 3 minutes behind Fourthwall).
     // If that is slow or down, use the backup copy that ships with the site.
     function getCatalog(url, ms) {
       var ctl = window.AbortController ? new AbortController() : null;
@@ -1209,7 +1209,7 @@
           return cat;
         }, function (err) { clearTimeout(t); throw err; });
     }
-    getCatalog(CFG.LIVE_CATALOG, 4000)
+    getCatalog(CFG.LIVE_CATALOG, 6000)
       .catch(function (err) {
         if (window.console) console.warn('[merch] live shelves unavailable, using backup', err);
         return getCatalog(BASE + 'catalog.json', 20000);
