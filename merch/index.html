@@ -39,6 +39,7 @@
       CHECKOUT_DOMAIN: "hnmmerch.store",
       API: "https://storefront-api.fourthwall.com/v1",
       IMAGE_RESIZER: "https://hicksnewmedia.com/.netlify/images",
+      LIVE_CATALOG: "/.netlify/functions/merch-catalog",
       SUPPORT_EMAIL: "info@hicksnewmedia.com",
       GA_ID: "G-84CLZGN2R7"
     };
@@ -1195,10 +1196,25 @@
       document.getElementById('reload').addEventListener('click', function () { location.reload(); });
     }
 
-    fetch(BASE + 'catalog.json', { cache: 'no-cache' })
-      .then(function (r) { if (!r.ok) throw new Error('catalog ' + r.status); return r.json(); })
+    // The shelves come live from the shop (1 to 3 minutes behind Fourthwall).
+    // If that is slow or down, use the backup copy that ships with the site.
+    function getCatalog(url, ms) {
+      var ctl = window.AbortController ? new AbortController() : null;
+      var t = ctl ? setTimeout(function () { ctl.abort(); }, ms) : 0;
+      return fetch(url, { cache: 'no-cache', signal: ctl ? ctl.signal : undefined })
+        .then(function (r) { if (!r.ok) throw new Error('catalog ' + r.status); return r.json(); })
+        .then(function (cat) {
+          clearTimeout(t);
+          if (!cat || !cat.products || !cat.products.length) throw new Error('empty catalog');
+          return cat;
+        }, function (err) { clearTimeout(t); throw err; });
+    }
+    getCatalog(CFG.LIVE_CATALOG, 6000)
+      .catch(function (err) {
+        if (window.console) console.warn('[merch] live shelves unavailable, using backup', err);
+        return getCatalog(BASE + 'catalog.json', 20000);
+      })
       .then(function (cat) {
-        if (!cat || !cat.products || !cat.products.length) throw new Error('empty catalog');
         prepare(cat); render();
         try { gtag('event', 'page_view', { page_location: location.href, page_title: document.title }); } catch (e) {}
         Cart.load();
