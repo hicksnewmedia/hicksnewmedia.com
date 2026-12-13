@@ -160,19 +160,30 @@ function slim(p, type, lines, rank) {
 /* ───────────── build ───────────── */
 export async function buildCatalog(log = () => {}) {
   log("Merch sync: reading the Fourthwall shop…");
-  const products = await allProductsOf("all");
+  // Ask for everything at once: the whole shop, the collection list, then
+  // every collection side by side (one after another took about 6 seconds).
+  const allP = allProductsOf("all");
+  const colP = api("/collections?size=100");
+  const pending = new Map();
+  const productsIn = (slug) => {
+    if (!pending.has(slug)) pending.set(slug, allProductsOf(slug));
+    return pending.get(slug);
+  };
+  for (const slug of HINT_COLLECTIONS) productsIn(slug);
+  const products = await allP;
   if (!products || products.length === 0) throw new Error("Fourthwall returned no products — refusing to publish an empty store.");
   const visible = products.filter((p) => p.access?.type === "PUBLIC");
   log(`  ${products.length} products (${visible.length} public)`);
 
-  const colRes = await api("/collections?size=100");
+  const colRes = await colP;
   const collections = (colRes?.results || []).map((c) => ({ ...c, name: clean(c.name) }));
+  for (const c of collections) if (!SKIP_COLLECTIONS.has(c.slug)) productsIn(c.slug);
 
   // Collections used only as hints (type shelves, best-seller order)
   const hints = {};
   const rank = new Map();
   for (const slug of HINT_COLLECTIONS) {
-    const items = await allProductsOf(slug);
+    const items = await productsIn(slug);
     hints[slug] = new Set((items || []).map((p) => p.id));
     if (slug === "most-popular") (items || []).forEach((p, i) => rank.set(p.id, i + 1));
     log(`  hint  ${slug}: ${items ? items.length : "missing"}`);
@@ -184,7 +195,7 @@ export async function buildCatalog(log = () => {}) {
   const addTo = (pid, lid) => { if (!lineOf.has(pid)) lineOf.set(pid, new Set()); lineOf.get(pid).add(lid); };
   for (const c of collections) {
     if (SKIP_COLLECTIONS.has(c.slug)) continue;
-    const items = await allProductsOf(c.slug);
+    const items = await productsIn(c.slug);
     log(`  line  ${c.slug}: ${items ? items.length : "missing"}`);
     if (!items || items.length === 0) continue;
     lineMeta.set(c.slug, { id: c.slug, label: LINE_NAMES[c.slug] || c.name });
