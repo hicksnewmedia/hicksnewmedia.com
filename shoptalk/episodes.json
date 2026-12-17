@@ -71,6 +71,175 @@
  ],
  "episodes": [
   {
+   "number": 4,
+   "slug": "ep-04",
+   "publish_at": "2026-12-15T10:00:00-08:00",
+   "title": "The $6.5 Billion Head Start",
+   "dek": "Verizon agreed to pay about $6.5 billion for Fidium, a fiber company valued at about $3.1 billion two years ago.",
+   "beat": "Enterprise, cloud & data infrastructure",
+   "tiles": [
+    {
+     "src": "/assets/shoptalk/ep04/tile-01.webp",
+     "alt": "Dre holds his phone up in the middle of the barbershop with a stunned grin while Keys looks up from the laptop on her knees with one eyebrow raised. Dre: Verizon just dropped $6.5 billion on some internet company I never heard of! Keys: Fidium. It's the wire to your front door. Title: The $6.5 Billion Head Start."
+    },
+    {
+     "src": "/assets/shoptalk/ep04/tile-02.webp",
+     "alt": "Scoop holds out his tablet, its screen glowing with golden lines running to little houses, while Dre leans in wide-eyed with his phone lowered. Scoop: It's fiber already in the ground. About 2 million homes and businesses. Dre: $6.5 billion... for wires in the dirt?"
+    },
+    {
+     "src": "/assets/shoptalk/ep04/tile-03.webp",
+     "alt": "Keys sits sideways in a barber chair turning her laptop toward Dre, its screen showing a bright line running down a street to the doors of small houses, while Dre scratches his head. Keys: A \"passing\" isn't a customer. It means the fiber already runs past your door. Dre: So they're buying doorsteps."
+    },
+    {
+     "src": "/assets/shoptalk/ep04/tile-04.webp",
+     "alt": "Unc holds his clippers beside a barber chair and peers skeptically over his reading glasses while Scoop, tablet at his side, answers with a knowing half-smile. Unc: Follow the money. What did this Fidium cost the last time it sold? Scoop: About $3.1 billion, debt included. That was 2024."
+    },
+    {
+     "src": "/assets/shoptalk/ep04/tile-05.webp",
+     "alt": "Unc rests a proud hand on the back of a worn vintage barber chair bolted to the floor while Dre, seated on the bench, lowers his phone as the point sinks in. Unc: In '92 I bought a shop with the chairs already bolted down. Paid extra. Building from scratch takes years. Dre: ...So Verizon's buying a head start."
+    },
+    {
+     "src": "/assets/shoptalk/ep04/tile-06.webp",
+     "alt": "Dre gestures excitedly while Miss Pearl, newspaper in her lap, looks at him over her cat-eye glasses with a dry smile and Scoop chuckles with his tablet under his arm. Dre: Bet! Buy it old, fix it up, flip it to somebody in a rush! Miss Pearl: Baby, sit down. Your cousin's still on his first flip. Scoop: No hype. Just the facts."
+    },
+    {
+     "src": "/assets/shoptalk/ep04/tile-07.webp",
+     "alt": "SHOP TALK end card with Scoop's portrait and the cast. Sources and the full breakdown at hicksnewmedia.com/shoptalk. Shop the merch at merch.hicksnewmedia.com."
+    }
+   ],
+   "facts": [
+    "On Dec. 7, 2026, Verizon agreed to buy fiber broadband provider Fidium for about $6.5 billion.",
+    "Fidium's fiber passes about 2 million homes and businesses across 13 states, which takes Verizon's fiber availability to 39 states.",
+    "Verizon also agreed to pay $1.5 billion for mid-band wireless spectrum licenses in 98 markets from Array Digital Infrastructure.",
+    "Fidium was formerly Consolidated Communications, which Searchlight and BCI took private in a deal valued at about $3.1 billion including debt; it closed Dec. 27, 2024.",
+    "The Fidium deal needs regulatory approval and is expected to close in early 2028. Not financial advice."
+   ],
+   "why": "Laying fiber means permits, crews and years of digging. Verizon wants 40 to 50 million fiber passings, and buying a network that is already in the ground gets it there faster. That speed has a price: about twice what the same company was valued at two years earlier.",
+   "sources": [
+    {
+     "label": "Verizon: acquisition of Fidium and Array Digital Infrastructure spectrum (Dec 7, 2026)",
+     "url": "https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum"
+    },
+    {
+     "label": "Fierce Network: Verizon buys Fidium for $6.5B and mid-band spectrum from Array Digital for $1.5B (Dec 2026)",
+     "url": "https://www.fierce-network.com/broadband/verizon-buys-fidium-65b-and-mid-band-spectrum-array-digital-15b"
+    },
+    {
+     "label": "Lightwave: Verizon's $6.5B Fidium acquisition brings fiber availability to 39 states (Dec 2026)",
+     "url": "https://www.lightwaveonline.com/home/news/55423782/verizons-65b-fidium-acquisition-brings-fiber-availability-to-39-states"
+    },
+    {
+     "label": "The Next Web: Verizon agrees to buy Fidium for $6.5B and Array spectrum for $1.5B (Dec 2026)",
+     "url": "https://thenextweb.com/news/verizon-fidium-acquisition-6-5b-array-spectrum"
+    },
+    {
+     "label": "PE Hub: Searchlight and BCI to take Consolidated Communications private (~$3.1B enterprise value incl. debt)",
+     "url": "https://www.pehub.com/searchlight-and-bci-to-take-fiber-provider-consolidated-communications-private/"
+    },
+    {
+     "label": "Consolidated Communications: take-private completed Dec 27, 2024",
+     "url": "https://consolidated.com/About-Us/Investor-Relations"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "slug": "wknd-03",
+   "edition": "weekend",
+   "publish_at": "2026-12-12T09:00:00-08:00",
+   "title": "Cable Came Back",
+   "dek": "YouTube TV's main plan is going from $82.99 to $89.99 a month. The shop asks: keep it, switch it, or drop it?",
+   "beat": "Subscriptions, fees & your monthly bill",
+   "tiles": [
+    {
+     "src": "/assets/shoptalk/wknd03/tile-01.webp",
+     "alt": "Dre sits in a barber chair glaring at his phone like it insulted him, while Unc stands behind him with his clippers paused, one eyebrow up. Dre: Y'all! YouTube TV going up seven dollars! Unc: Welcome back to cable, young man. Title: Cable Came Back."
+    },
+    {
+     "src": "/assets/shoptalk/wknd03/tile-02.webp",
+     "alt": "Keys, on the waiting bench, turns her sticker-covered laptop toward Dre, its screen showing a line stepping upward, while Dre leans in and squints. Keys: Main plan: $82.99 to $89.99. It hits your bill starting Jan. 6. Dre: So they just raise it? Fact: YouTube TV's main plan rises from $82.99 to $89.99 a month. New members pay it now; current members from their first bill on or after Jan. 6, 2027."
+    },
+    {
+     "src": "/assets/shoptalk/wknd03/tile-03.webp",
+     "alt": "Scoop, tablet at his side, explains with an open palm while Dre, sitting in the barber chair with his phone in his lap, listens with a worried face. Scoop: Seven a month is $84 a year. Small hikes are how big bills sneak in. Fact: YouTube TV launched in 2017 at $35 a month. At $89.99, the main plan costs about 157% more, close to $1,080 a year before taxes."
+    },
+    {
+     "src": "/assets/shoptalk/wknd03/tile-04.webp",
+     "alt": "Unc leans on his empty barber chair, clippers in hand, pointing a knowing finger at the reader with a sly half-smile. Unc: Follow the money. They raise it seven 'cause they know you won't leave over seven. Fact: It's not just one app. NerdWallet: keeping all 14 major and minor streaming services ad-free costs $21 more a month than at the start of 2026."
+    },
+    {
+     "src": "/assets/shoptalk/wknd03/tile-05.webp",
+     "alt": "Dre holds up his phone showing a game like it's evidence, pleading, while Scoop, tablet under his arm, raises one finger with a reassuring smile. Dre: But I need my games! Scoop: Then pay for what you watch. The genre plans didn't go up. Fact: YouTube TV's cheaper genre plans keep their prices, and there's no long-term contract: members can pause, change or cancel anytime."
+    },
+    {
+     "src": "/assets/shoptalk/wknd03/tile-06.webp",
+     "alt": "Miss Pearl looks over her cat-eye glasses at Dre from her chair, newspaper in her lap, while Dre grins sheepishly and rubs the back of his neck. Miss Pearl: Baby, sit down. Pay for what you watch, not what you scroll past. Dre: Yes ma'am. Fact: Drop what you don't watch before Jan. 6. Leaving isn't automatically cheaper: Hulu + Live TV runs $99.99 a month."
+    },
+    {
+     "src": "/assets/shoptalk/wknd03/tile-07.webp",
+     "alt": "SHOP TALK Weekend Edition end card with Scoop's portrait and the cast. The tech in your hands, from the barbershop. Sources and the full breakdown at hicksnewmedia.com/shoptalk. New every Saturday. Shop the merch at merch.hicksnewmedia.com."
+    }
+   ],
+   "facts": [
+    "YouTube TV is raising its main plan from $82.99 to $89.99 a month, a $7 increase it began telling subscribers about on Dec. 3, 2026.",
+    "New members pay the new price now; current members pay it from their first billing cycle on or after Jan. 6, 2027.",
+    "YouTube TV's cheaper genre plans keep their current prices, and the service has no long-term contract, so members can pause, change or cancel at any time.",
+    "YouTube TV launched in 2017 at $35 a month; at $89.99, the main plan costs about 157% more.",
+    "NerdWallet found that keeping all 14 major and minor streaming services ad-free costs $21 more a month than at the start of 2026."
+   ],
+   "why": "A $7 hike feels too small to act on, and that is exactly why companies make them that size. Small, regular increases add up: this one alone is $84 a year. The fix is a checkup before the new price hits: look at what you actually watch and pay only for that.",
+   "sources": [
+    {
+     "label": "Neowin: YouTube TV raises prices again, adding $7 to its base plan (Dec 3, 2026)",
+     "url": "https://www.neowin.net/news/youtube-tv-raises-prices-again-adding-7-to-its-base-plan/"
+    },
+    {
+     "label": "TheWrap: YouTube TV raises base plan price by $7 to $89.99 per month",
+     "url": "https://www.thewrap.com/industry-news/business/youtube-tv-base-plan-price-increase-december-2026/"
+    },
+    {
+     "label": "Money Talks News: YouTube TV raises prices again",
+     "url": "https://www.moneytalksnews.com/youtube-tv-raises-prices-again-see-by-how-much/"
+    },
+    {
+     "label": "Digital Trends: YouTube TV just made cutting the cord feel a whole lot like paying for cable again",
+     "url": "https://digitaltrends.com/movies/youtube-tv-just-made-cutting-the-cord-feel-a-whole-lot-like-paying-for-cable-again"
+    },
+    {
+     "label": "Betanews: YouTube TV raises base plan to $89.99",
+     "url": "https://betanews.com/article/youtube-tv-raises-base-plan-89-99/"
+    },
+    {
+     "label": "gHacks: YouTube TV raises its standard plan to $89.99 a month (Dec 4, 2026)",
+     "url": "https://www.ghacks.net/2026/12/04/youtube-tv-raises-its-standard-plan-to-89-99-a-month-pushing-the-yearly-cost-near-1080/"
+    },
+    {
+     "label": "GadgetReview: YouTube TV now costs $89.99 a month, up 157% since its 2017 launch",
+     "url": "https://www.gadgetreview.com/youtube-tv-now-costs-89-99-a-month-up-157-since-its-2017-launch-users-are-outraged"
+    },
+    {
+     "label": "Dexerto: YouTube TV raises subscription prices again",
+     "url": "https://www.dexerto.com/youtube/youtube-tv-raises-subscription-prices-again-as-monthly-cost-hits-90-3433821/"
+    },
+    {
+     "label": "Android Central: YouTube TV is getting another price hike",
+     "url": "https://www.androidcentral.com/streaming-tv/youtube-tv/youtube-tv-is-getting-another-price-hike-and-usd90-a-month-is-getting-ridiculous"
+    },
+    {
+     "label": "NerdWallet: How much did TV streaming prices climb in 2026? (Dec 1, 2026)",
+     "url": "https://www.nerdwallet.com/finance/news/tv-streaming-costs-2026"
+    },
+    {
+     "label": "Wisevoter: Streaming costs climb as subscriptions outpace inflation (Dec 5, 2026)",
+     "url": "https://wisevoter.com/world/us/2026/12/05/streaming-subscriptions-cost-more-2026"
+    }
+   ],
+   "verdict": {
+    "call": "DROP",
+    "text": "Drop what you don't watch. Before your first bill on or after Jan. 6, check whether a cheaper genre plan covers your shows, or pause. If you leave, compare first: Hulu + Live TV costs $99.99 a month."
+   }
+  },
+  {
    "number": 3,
    "slug": "ep-03",
    "publish_at": "2026-12-08T10:00:00-08:00",

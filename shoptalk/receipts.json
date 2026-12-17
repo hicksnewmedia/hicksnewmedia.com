@@ -8,6 +8,135 @@
  },
  "episodes": [
   {
+   "ep": "11",
+   "slug": "youtube-ai-music-payouts",
+   "publish_at": "2026-12-18T08:00:00-08:00",
+   "title": "YouTube just cut fully AI songs out of its subscription money. Here's what it doesn't touch.",
+   "cover": "/assets/receipts/ep11/cover.webp",
+   "receipts": [
+    {
+     "text": "YouTube: 'we're currently rolling out changes to exclude tracks that are fully AI from subscription payouts, which keeps more of what fans pay going to human artists.' The post does not define 'fully AI'.",
+     "source": "YouTube Official Blog, Waleed Diab (Global Head of Recorded Music Business Development), Dec 4, 2026; Music Business Worldwide (Dec 5) notes the post doesn't specify how 'fully AI' is determined",
+     "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+    },
+    {
+     "text": "YouTube is 'starting to roll out' a tool for artists and their representatives that scans for AI-generated content simulating a participating artist's singing voice; on a match, 'the artist chooses whether to request removal or leave it up'.",
+     "source": "YouTube Official Blog, Dec 4, 2026",
+     "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+    },
+    {
+     "text": "'We've surpassed 150 million YouTube Music and Premium subscribers globally, including trials.'",
+     "source": "Google/Alphabet CEO Sundar Pichai, Q3 2026 earnings remarks, Oct 28, 2026",
+     "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/"
+    },
+    {
+     "text": "Tidal: '96% of the AI-generated tracks in our catalog received zero streams'; 'From September through November 2026, 43% of tracks delivered to Tidal were wholly AI-generated'; Tidal will remove music it determines to be 100% AI-generated; policy effective Dec 9, 2026.",
+     "source": "Tidal AI Policy (effective and last updated Dec 9, 2026)",
+     "url": "https://www.tidal.com/ai-policy"
+    },
+    {
+     "text": "Waleed Diab told Billboard 'there's still the ability to earn ad revenue from our ad-supported service for these AI-generated songs.' (Billboard page could not be opened directly from here; quote verified via Music Business Worldwide.)",
+     "source": "Billboard, as quoted by Music Business Worldwide, Dec 5, 2026",
+     "url": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/"
+    }
+   ],
+   "links": {
+    "youtube": "https://www.youtube.com/shorts/gaJQMTrLTdo",
+    "tiktok": null
+   }
+  },
+  {
+   "ep": "10",
+   "slug": "verizon-fidium",
+   "publish_at": "2026-12-16T08:00:00-08:00",
+   "title": "Verizon is paying $6.5 billion for Fidium. Here's what 'two million fiber passings' really means.",
+   "cover": "/assets/receipts/ep10/cover.webp",
+   "receipts": [
+    {
+     "text": "Verizon entered a definitive agreement to acquire Fidium for approximately $6.5 billion (about 9.5x estimated 2027 EBITDA, synergy and tax adjusted); expected to close in early 2028, subject to regulatory approvals. Owners: Searchlight and British Columbia Investment Management Corporation.",
+     "source": "Verizon news release, Dec 7, 2026",
+     "url": "https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum"
+    },
+    {
+     "text": "Separate $1.5 billion purchase of 255 mid-band (Lower C-Band) licenses across 98 markets covering nearly 32 million people from Array Digital Infrastructure; the release gives no closing date for the spectrum deal.",
+     "source": "Verizon news release, Dec 7, 2026",
+     "url": "https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum"
+    },
+    {
+     "text": "Fidium adds approximately two million fiber passings (about 2.5 million total passings) across 13 states, bringing Verizon's total fiber availability to 39 states. The release gives no customer count.",
+     "source": "Verizon news release, Dec 7, 2026",
+     "url": "https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum"
+    },
+    {
+     "text": "Consolidated Communications changed its name to Fidium (Sept 22, 2025).",
+     "source": "Business Wire, 'Consolidated Communications Becomes Fidium, Uniting All Services Under One Bold Identity', Sept 22, 2025",
+     "url": "https://www.businesswire.com/news/home/20250922300560/en"
+    },
+    {
+     "text": "On Oct 16, 2023, Consolidated agreed to be acquired by Searchlight and BCI in an all-cash transaction with an enterprise value of approximately $3.1 billion, including the assumption of debt ($4.70/share; 9.6x LTM EBITDA).",
+     "source": "BCI / Consolidated Communications release, Oct 16, 2023 (also SEC DEFA14A)",
+     "url": "https://www.bci.ca/?p=12662"
+    },
+    {
+     "text": "'About $8 billion in one announcement' is the sum of the two deals announced together on Dec 7, 2026 ($6.5B + $1.5B).",
+     "source": "Arithmetic on the Verizon news release",
+     "url": "https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum"
+    }
+   ],
+   "links": {
+    "youtube": "https://www.youtube.com/shorts/ubPCyTsWHYY",
+    "tiktok": null
+   }
+  },
+  {
+   "ep": "09",
+   "slug": "exchange-owa-zero-day",
+   "publish_at": "2026-12-14T08:00:00-08:00",
+   "title": "Attackers are exploiting a Microsoft Exchange bug with no patch. The emergency fix is one Microsoft told admins to remove.",
+   "cover": "/assets/receipts/ep09/cover.webp",
+   "receipts": [
+    {
+     "text": "On Dec 6, 2026 Microsoft disclosed CVE-2026-145693, an Outlook Web Access (OWA) vulnerability in on-premises Exchange Server; 'Exploitation has been detected.' An attacker sends a specially crafted email; if the user opens it in OWA and certain interaction conditions are met, arbitrary JavaScript can run in the browser context.",
+     "source": "Microsoft Exchange Team Blog, 'Addressing the Exchange Server December 2026 vulnerability CVE-2026-145693' (Dec 6, 2026; updated Dec 10)",
+     "url": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588"
+    },
+    {
+     "text": "Affected: Exchange Server Subscription Edition (SE) at any update level; Exchange Online is not impacted; Exchange 2016 and 2019 are out of support and 'should be considered permanently vulnerable'.",
+     "source": "Microsoft Exchange Team Blog (Dec 6, 2026)",
+     "url": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588"
+    },
+    {
+     "text": "CVSS score 9.3 (critical).",
+     "source": "CERT-EU Security Advisory 2026-023 (Dec 7, 2026), citing Microsoft's advisory",
+     "url": "https://cert.europa.eu/publications/security-advisories/2026-023/"
+    },
+    {
+     "text": "Dec 8, 2026 Exchange security updates do not fix CVE-2026-145693: 'No, the permanent fix for CVE-2026-145693 is not yet available. This is coming in a future Exchange SE update. Until then, mitigation is required.' No date given. Checked again Dec 13: still no fix.",
+     "source": "Microsoft Exchange Team Blog, 'Released: December 2026 Exchange Server Security Updates' (Dec 8, 2026)",
+     "url": "https://techcommunity.microsoft.com/blog/exchange/released-december-2026-exchange-server-security-updates/4579442"
+    },
+    {
+     "text": "December 2026 Patch Tuesday fixed more than 1,300 vulnerabilities (Krebs counts at least 1,326; SANS ISC counts 1,329).",
+     "source": "Krebs on Security (Dec 8, 2026); SANS Internet Storm Center diary (Dec 8, 2026)",
+     "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
+    },
+    {
+     "text": "The mitigation is 'exactly the same' as the one for CVE-2026-42897 (May 2026); servers that still have that mitigation are already mitigated.",
+     "source": "Microsoft Exchange Team Blog (Dec 6, 2026)",
+     "url": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588"
+    },
+    {
+     "text": "Microsoft's July 2026 Exchange update post told admins to remove CVE-2026-42897 mitigations after installing the July update ('Remove CVE-2026-42897 mitigations after installation').",
+     "source": "Microsoft Exchange Team Blog, 'Released: July 2026 Exchange Server Security Updates'; Krebs on Security (Ivanti's Chris Goettl) Dec 8, 2026",
+     "url": "https://techcommunity.microsoft.com/blog/exchange/released-july-2026-exchange-server-security-updates/4534146"
+    }
+   ],
+   "links": {
+    "youtube": "https://www.youtube.com/shorts/MfoOdNVddKM",
+    "tiktok": null
+   }
+  },
+  {
    "ep": "08",
    "slug": "google-ai-clicks-search-console",
    "publish_at": "2026-12-11T08:00:00-08:00",
