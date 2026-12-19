@@ -1,0 +1,60 @@
+name: Sync Channel Stats
+
+# Twice a month, reads the @JamesHicks YouTube channel's public totals and,
+# if they moved, updates every place the site states them (home page, media
+# kit, Ask James chatbot). Commits the change and tells Netlify to deploy.
+# Nobody has to remember to update the subscriber count.
+
+on:
+  workflow_dispatch:           # the "Run workflow" button on GitHub
+  schedule:
+    - cron: "23 15 1,15 * *"   # the 1st and 15th, about 7:23 AM Pacific
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-channel-stats
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Read YouTube and update the site's numbers
+        run: node scripts/sync-channel-stats.mjs
+
+      - name: Commit if changed
+        id: commit
+        run: |
+          if git diff --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Numbers unchanged. Nothing to commit."
+          else
+            git config user.name  "hnm-stats-bot"
+            git config user.email "stats-bot@hicksnewmedia.com"
+            git add index.html mediakit/index.html netlify/functions/ask-james.js scripts/channel-stats.json
+            git commit -m "Sync Channel Stats — refresh YouTube numbers"
+            git pull --rebase
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "Committed the refreshed numbers."
+          fi
+
+      - name: Trigger Netlify deploy
+        if: steps.commit.outputs.changed == 'true'
+        run: |
+          if [ -z "${{ secrets.NETLIFY_BUILD_HOOK }}" ]; then
+            echo "NETLIFY_BUILD_HOOK secret is not set. Netlify still deploys from the push."
+            exit 0
+          fi
+          curl -fsS -X POST -d '{}' "${{ secrets.NETLIFY_BUILD_HOOK }}"
+          echo "Netlify build hook fired."

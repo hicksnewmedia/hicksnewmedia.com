@@ -73,6 +73,15 @@ A single-page store on top of Fourthwall. Shelves come live from
 `merch-catalog.mjs`; `merch/catalog.json` is the backup, refreshed by the
 `Sync Merch` GitHub Action. Checkout happens on Fourthwall.
 
+## YouTube numbers
+
+The subscriber, view and video totals on the home page, the media kit and in
+the chatbot prompt are refreshed by the `Sync Channel Stats` GitHub Action on
+the 1st and 15th of each month. `scripts/sync-channel-stats.mjs` reads the
+channel's public About page and rewrites each spot; `scripts/channel-stats.json`
+remembers what the site currently shows. If you reword one of those lines by
+hand, update its template in the script.
+
 ## Supabase (`supabase/`)
 
 Project `hicksnewmedia`. Tables used by this site:
