@@ -3,6 +3,11 @@ https://links.hicksnewmedia.com/*     https://shelf.hicksnewmedia.com  301!
 https://merch.hicksnewmedia.com/products/*  /merch/index.html    200!
 https://merch.hicksnewmedia.com/*           /merch/:splat        200!
 
+# The old link hub (The Stack) is retired. The Shelf replaced it, so the
+# old /links address on the main site forwards there too.
+/links        https://shelf.hicksnewmedia.com  301!
+/links/*      https://shelf.hicksnewmedia.com  301!
+
 # Show sponsorships live on hnm.live (THE PLUG, Oct 2026). One home for
 # packages, booking and partner logins; this domain only forwards.
 /partners     https://hnm.live/partners          301!

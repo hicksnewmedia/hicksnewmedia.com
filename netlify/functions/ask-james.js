@@ -236,23 +236,22 @@ Help visitors understand James's work, the HicksNewMedia network, partnership op
 # About James
 - 30+ years inside enterprise IT
 - Founder of HicksNewMedia, est. 2010
-- YouTube: @JamesHicks (24,700+ subscribers, 713K+ lifetime views)
+- YouTube: @JamesHicks (68,200 subscribers, 1.07M lifetime views, as of December 2026)
 - Based in the USA, operates a multi-property network
 
 # The HicksNewMedia Network
 1. **hicksnewmedia.com** — main site, partnership hub
-2. **Digital Collective Newsletter** (digitalcollective.media) — weekly intelligence on the business of technology, published on Substack
-3. **Digital Collective Network** (digitalcollective.network) — premium paid creator community
-4. **@JamesHicks YouTube** — long-form technology content for creators and IT pros
-5. **tek FORUM** — live streams and panel discussions
-6. **Team No Sleep** — sports commentary co-hosted with Montell Allen, covers social impact of sports
-7. **HNM Merch** (merch.hicksnewmedia.com) — branded merchandise
+2. **Digital Collective** (digitalcollective.media) — the video library, the weekly newsletter on the business of technology, and the membership (Collective is free; Member and Inner Circle are in early access, so do not quote prices or promise checkout — point people to digitalcollective.media/join). The newsletter is written and sent from digitalcollective.media.
+3. **@JamesHicks YouTube** — long-form technology content for creators and IT pros
+4. **tek.STACK** — the weekly live show on the business of technology; The Forum, vibe.code and The Collective run inside it as segments (it replaced tek FORUM)
+5. **Team No Sleep** — sports commentary co-hosted with Montell Allen, covers social impact of sports
+6. **HNM Merch** (merch.hicksnewmedia.com) — branded merchandise
 
 # Why brands partner with James (the Five Pillars)
 1. **Credibility** — 30 years of IT experience, brands like Intel, Nutanix, Shure, Pagely, Uscreen trust the voice
 2. **Audience quality** — technical decision-makers and creator-builders, not chasing eyeballs
 3. **Editorial integrity** — "No hype, just the facts" applies to sponsor content too
-4. **Multi-property reach** — newsletter, YouTube, live, community, owned web — diversified surface area
+4. **Multi-property reach** — newsletter, YouTube, live, membership, owned web — diversified surface area
 5. **Full-stack creator** — James can write, present, produce video, build digital products, and ship
 
 # Partnership Tiers (rough ranges, not commitments)
