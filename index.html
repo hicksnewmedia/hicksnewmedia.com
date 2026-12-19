@@ -1989,7 +1989,7 @@
       <div class="hero-inner">
         <div class="hero-content reveal">
           <div class="hero-meta">
-            <div class="hero-meta-item"><span class="pulse"></span> Available for partnerships · Q3 2026</div>
+            <div class="hero-meta-item"><span class="pulse"></span> Available for partnerships · Q1 2027</div>
             <div class="hero-meta-item">Est. 2010 · HicksNewMedia</div>
           </div>
           <h1 class="display-xl">
@@ -2037,7 +2037,7 @@
           <div class="stat-label">Brand Partnerships</div>
         </div>
         <div class="hero-stat">
-          <div class="stat-num">25.5<span class="accent">K</span></div>
+          <div class="stat-num">68<span class="accent">K</span></div>
           <div class="stat-label">YouTube Subs</div>
         </div>
         <div class="hero-stat">
@@ -2045,7 +2045,7 @@
           <div class="stat-label">Owned Properties</div>
         </div>
         <div class="hero-stat">
-          <div class="stat-num">1.5<span class="accent">K+</span></div>
+          <div class="stat-num">1.7<span class="accent">K+</span></div>
           <div class="stat-label">Videos Published</div>
         </div>
       </div>
@@ -2141,7 +2141,7 @@
           <div class="ncard-tag">01 — Flagship</div>
           <div>
             <div class="ncard-title">@JamesHicks</div>
-            <div class="ncard-meta">YouTube · 25,500 subscribers · 1,564 videos</div>
+            <div class="ncard-meta">YouTube · 68,200 subscribers · 1,761 videos</div>
             <p class="ncard-desc">Long-form and Shorts covering IT modernization, the creator economy, and the AI tools both worlds run on. Audience skews technical professionals and creator-builders.</p>
             <div class="ncard-link">Watch the channel <span>→</span></div>
           </div>
@@ -2237,7 +2237,7 @@
       <div class="section-head reveal">
         <div class="kicker">When You Work With Me</div>
         <h2 class="display-lg">Five reasons sponsors come back.</h2>
-        <p class="lede">A 25K subscriber consumer channel and a 25K technical-decision-maker channel are not the same product. This is what's actually on the table.</p>
+        <p class="lede">A 68K subscriber consumer channel and a 68K technical-decision-maker channel are not the same product. This is what's actually on the table.</p>
       </div>
 
       <div class="pillars-list">
@@ -2310,7 +2310,7 @@
           <div class="tier-badge">Most chosen</div>
           <div class="tier-num">Tier 03</div>
           <div class="tier-name">The Bundle</div>
-          <div class="tier-desc">YouTube integration + Digital Collective newsletter slot + premium community spotlight + 1 Short. Three to five touchpoints. One invoice.</div>
+          <div class="tier-desc">YouTube integration + Digital Collective newsletter slot + tek.STACK live segment + 1 Short. Three to five touchpoints. One invoice.</div>
           <div class="tier-price">
             <span class="price-label">Starting at</span>
             $3,500–$7,500
@@ -2330,7 +2330,7 @@
 
       <div class="partnership-foot reveal">
         <div class="label">Custom scopes, retainers, and conference partnerships available on request. All packages include strategy, scripting, production, and post-publish reporting.</div>
-        <div style="display:flex; gap:14px;">
+        <div style="display:flex; flex-wrap:wrap; gap:14px;">
           <a href="/book" data-cal-link="jameshicks" data-cal-namespace="" class="btn btn-primary">Book a partnership call <span class="arrow">→</span></a>
           <a href="https://mediakit.hicksnewmedia.com" class="btn btn-ghost">Get the media kit <span class="arrow">↓</span></a>
         </div>
@@ -3117,7 +3117,7 @@
         var text = (a.textContent || '').toLowerCase().trim().slice(0, 50);
         if (!href) return;
 
-        if (href.indexOf('booking.hicksnewmedia.com') !== -1 || href === '/book' || href.endsWith('/book')) {
+        if (href === '/book' || href.endsWith('/book')) {
           track('book_call_click', { link_text: text, link_url: href });
         } else if (href.indexOf('mediakit.hicksnewmedia.com') !== -1) {
           track('media_kit_click', { link_text: text, link_url: href });
@@ -3129,7 +3129,7 @@
           track('newsletter_click', { link_text: text, link_url: href });
         } else if (href.indexOf('merch.hicksnewmedia.com') !== -1 || href.indexOf('hnmmerch') !== -1) {
           track('merch_click', { link_text: text, link_url: href });
-        } else if (href.indexOf('shelf.hicksnewmedia.com') !== -1 || href.indexOf('links.hicksnewmedia.com') !== -1) {
+        } else if (href.indexOf('shelf.hicksnewmedia.com') !== -1) {
           track('external_property_click', { property: 'shelf', link_url: href });
         } else if (/youtube\.com\/(@?jameshicks|c\/jameshicks)/i.test(href)) {
           track('youtube_click', { link_text: text, link_url: href });

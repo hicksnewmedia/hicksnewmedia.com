@@ -6,6 +6,10 @@
 #   hicksnewmedia.com           → /index.html          (main site)
 #   mediakit.hicksnewmedia.com  → /mediakit/index.html (browser media kit)
 #   links.hicksnewmedia.com     → 301 → shelf.hicksnewmedia.com (retired Aug 2026)
+#   merch.hicksnewmedia.com     → /merch/              (merch store)
+#
+# NOTE: _redirects takes precedence over the rules in this file. Subdomain
+# routing lives there; check it first.
 #
 # Subdomain pages reference shared assets at /assets/*, which serve
 # from the same site root for every subdomain.
@@ -13,12 +17,14 @@
 # Also serves:
 #   /ask  → Ask James AI chatbot (dedicated page)
 #   /book → Cal.com booking page (inline calendar embed)
-#   /.netlify/functions/ask-james → chatbot serverless function
+#   /.netlify/functions/ask-james            → chatbot
+#   /.netlify/functions/newsletter-subscribe → forwards sign-ups to Digital Collective
+#   /.netlify/functions/merch-catalog        → live merch shelves
 # ════════════════════════════════════════════════════════════════════════
 
 [build]
   publish = "."
-  # Functions live in netlify/functions/ for the Ask James chatbot
+  # Functions live in netlify/functions/ (chatbot, newsletter forward, merch shelves)
   functions = "netlify/functions"
 
 [functions]
