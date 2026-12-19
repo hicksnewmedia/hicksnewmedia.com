@@ -14,3 +14,9 @@ https://merch.hicksnewmedia.com/*           /merch/:splat        200!
 /partners/*   https://hnm.live/partners/:splat   301!
 /sponsor      https://hnm.live/partners          301!
 /sponsors     https://hnm.live/partners          301!
+
+# Working files for the repo, not pages. Keep them off the public site.
+/CLAUDE.md     /index.html  404!
+/README.md     /index.html  404!
+/supabase/*    /index.html  404!
+/scripts/*     /index.html  404!
