@@ -88,6 +88,9 @@ Project `hicksnewmedia`. Tables used by this site:
 
 - `latest_videos`: the "From the Channel" cards, refreshed daily by the
   `update-videos` edge function.
+- `live_status`: whether the channel is live right now, read by the live banner.
+  Refreshed every 5 minutes by the `check-youtube-status` job and edge function
+  (the function's source is deployed in Supabase, not kept in this repo).
 - `partnership_inquiries`: the contact form.
 - `newsletter_subscribers`: newsletter sign-ups (see above).
 - The Ask James chatbot tables.
