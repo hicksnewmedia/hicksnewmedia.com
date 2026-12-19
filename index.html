@@ -735,6 +735,31 @@
       transition: opacity 0.25s;
     }
     .trusted-logos .text-logo:hover { opacity: 1; }
+    .trusted-logos .text-logo:focus-visible { opacity: 1; outline: 2px solid var(--signal); outline-offset: 6px; }
+
+    /* Slow-scrolling row. Switched on by script; without it (or with
+       reduced motion) the names stay a plain wrapped list. */
+    .trusted-inner > .trusted-logos { min-width: 0; }
+    .trusted-logos.is-marquee {
+      flex-wrap: nowrap;
+      gap: 0;
+      overflow: hidden;
+      padding: 8px 0;
+      -webkit-mask-image: linear-gradient(to right, transparent 0, #000 56px, #000 calc(100% - 56px), transparent 100%);
+              mask-image: linear-gradient(to right, transparent 0, #000 56px, #000 calc(100% - 56px), transparent 100%);
+    }
+    .trusted-track {
+      display: flex;
+      align-items: center;
+      flex: 0 0 auto;
+      gap: 56px;
+      padding-right: 56px;
+      white-space: nowrap;
+      animation: trusted-scroll var(--trusted-secs, 60s) linear infinite;
+    }
+    .trusted-logos.is-marquee:hover .trusted-track,
+    .trusted-logos.is-marquee:focus-within .trusted-track { animation-play-state: paused; }
+    @keyframes trusted-scroll { to { transform: translateX(-100%); } }
 
     @media (max-width: 760px) {
       .trusted-inner { grid-template-columns: 1fr; gap: 28px; }
@@ -2067,6 +2092,35 @@
       </div>
     </div>
   </section>
+  <script>
+  /* Trusted By: slow scroll. Add a name to the list above and it joins the loop. */
+  (function () {
+    var row = document.querySelector('.trusted-logos');
+    if (!row || !row.children.length) return;
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var track = document.createElement('div');
+    track.className = 'trusted-track';
+    while (row.firstChild) track.appendChild(row.firstChild);
+    row.appendChild(track);
+    row.classList.add('is-marquee');
+    function fill() {
+      row.querySelectorAll('.trusted-track[aria-hidden]').forEach(function (c) { c.remove(); });
+      var w = track.getBoundingClientRect().width;
+      if (!w) return;
+      var copies = Math.max(1, Math.ceil(row.clientWidth / w));
+      row.style.setProperty('--trusted-secs', Math.round(w / 28) + 's'); /* 28px a second */
+      for (var i = 0; i < copies; i++) {
+        var c = track.cloneNode(true);
+        c.setAttribute('aria-hidden', 'true');
+        c.querySelectorAll('a').forEach(function (a) { a.tabIndex = -1; });
+        row.appendChild(c);
+      }
+    }
+    fill();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fill);
+    var t; addEventListener('resize', function () { clearTimeout(t); t = setTimeout(fill, 200); });
+  })();
+  </script>
 
   <!-- ════════════════════════════════════════════════════════════
        WHY JAMES
@@ -2100,7 +2154,7 @@
         <div class="why-card reveal">
           <div class="why-num">02 — Trusted</div>
           <h3>Brands that have to be careful keep choosing me.</h3>
-          <p>15 consecutive years of CES coverage. Published partnerships with Intel, Shure, Pagely, Nutanix, and Uscreen. Editorial philosophy since day one: <strong>No Hype. Just the Facts.</strong></p>
+          <p>15 consecutive years of CES coverage. Published partnerships with Intel, Shure, Pagely, Nutanix, Uscreen, and Ecamm. Editorial philosophy since day one: <strong>No Hype. Just the Facts.</strong></p>
           <div class="why-stat">Editorial standard: independent · transparent · accountable</div>
         </div>
         <div class="why-card reveal">

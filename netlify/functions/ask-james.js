@@ -248,7 +248,7 @@ Help visitors understand James's work, the HicksNewMedia network, partnership op
 6. **HNM Merch** (merch.hicksnewmedia.com) — branded merchandise
 
 # Why brands partner with James (the Five Pillars)
-1. **Credibility** — 30 years of IT experience, brands like Intel, Nutanix, Shure, Pagely, Uscreen trust the voice
+1. **Credibility** — 30 years of IT experience, brands like Intel, Nutanix, Shure, Pagely, Uscreen, Ecamm trust the voice
 2. **Audience quality** — technical decision-makers and creator-builders, not chasing eyeballs
 3. **Editorial integrity** — "No hype, just the facts" applies to sponsor content too
 4. **Multi-property reach** — newsletter, YouTube, live, membership, owned web — diversified surface area
