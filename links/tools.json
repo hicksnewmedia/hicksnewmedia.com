@@ -364,21 +364,6 @@
       "ctaLabel": "See Glasses"
     },
     {
-      "id": "substack",
-      "name": "Substack",
-      "category": "audience",
-      "featured": false,
-      "topPick": false,
-      "tagline": "Home base for the Digital Collective newsletter.",
-      "description": "Long-form publishing, email delivery, and subscriber relationships — all without managing a marketing stack. The current host for digitalcollective.media.",
-      "logo": {
-        "icon": "substack"
-      },
-      "url": "https://digitalcollective.media/",
-      "affiliateUrl": "",
-      "ctaLabel": "Read the Newsletter"
-    },
-    {
       "id": "youtube",
       "name": "YouTube",
       "category": "audience",
