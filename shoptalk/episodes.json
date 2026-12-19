@@ -72,6 +72,103 @@
  "episodes": [
   {
    "number": 4,
+   "slug": "wknd-04",
+   "edition": "weekend",
+   "publish_at": "2026-12-19T09:00:00-08:00",
+   "title": "Who Cancels the Canceler?",
+   "dek": "Rocket Money, the app that cancels subscriptions, will pay $27.5 million over claims its own plan was hard to cancel.",
+   "beat": "Subscriptions, fees & your monthly bill",
+   "tiles": [
+    {
+     "src": "/assets/shoptalk/wknd04/tile-01.webp",
+     "alt": "Dre sits in the barber chair proudly holding up his phone to Unc, who stands behind him with his clippers paused and one eyebrow raised. Dre: Got an app that cancels all my subscriptions for me. Unc: And who cancels the app? Title: Who Cancels the Canceler?"
+    },
+    {
+     "src": "/assets/shoptalk/wknd04/tile-02.webp",
+     "alt": "Keys, on the waiting bench with her sticker-covered laptop, smirks as a glowing screen pops out showing an endless tunnel of blank boxes, while Dre clutches the top of his head. Keys: Funny you ask. The FTC says quitting its Premium plan took up to 15 screens. Dre: Fifteen?! I got things to do! Fact: Rocket Money agreed to pay $27.5M to settle FTC and five-state claims that it overstated savings and made Premium hard to cancel. It neither admits nor denies them."
+    },
+    {
+     "src": "/assets/shoptalk/wknd04/tile-03.webp",
+     "alt": "Scoop, holding a tablet that shows one tall bar beside a short one, explains with an open palm while Dre, in the barber chair, raises his eyebrows. Scoop: Yearly savings in the ads: $700. Regulators say the real average was under $200. Fact: Per the complaint, users who joined May 2020 to May 2025 saved under $200 a year on average. Only 5.6% saved more than $700."
+    },
+    {
+     "src": "/assets/shoptalk/wknd04/tile-04.webp",
+     "alt": "Unc leans on an empty barber chair, clippers in hand, pointing a knowing finger at the reader with a sly half-smile. Unc: Follow the money. Save you five a month, charge you thirty up front. Fact: Bill negotiation charged upfront for a full year of savings. Complaint example: a $5-a-month cut, at the 50% option, meant a $30 fee."
+    },
+    {
+     "src": "/assets/shoptalk/wknd04/tile-05.webp",
+     "alt": "Dre leans forward hopefully with his phone in both hands while Scoop, tablet under his arm, raises one finger with a reassuring smile. Dre: So do I get my money back? Scoop: Maybe. $25 million is set aside for refunds. Nobody should charge you to claim it. Fact: $25M of the deal goes to refunds once a judge approves it. A claims administrator will contact eligible customers."
+    },
+    {
+     "src": "/assets/shoptalk/wknd04/tile-06.webp",
+     "alt": "Miss Pearl looks over her cat-eye glasses at Dre from her chair, newspaper in her lap, while Dre grins sheepishly, rubs his neck and slides his phone into his hoodie pocket. Miss Pearl: Baby, sit down. If it costs more than it saves, it's just another bill. Dre: Yes ma'am. Fact: Drop any money app that can't show you real savings. Rocket Money says it already changed its practices and estimates $1.3B in savings for users."
+    },
+    {
+     "src": "/assets/shoptalk/wknd04/tile-07.webp",
+     "alt": "SHOP TALK Weekend Edition end card with Scoop's portrait and the cast. The tech in your hands, from the barbershop. Sources and the full breakdown at hicksnewmedia.com/shoptalk. New every Saturday. Shop the merch at merch.hicksnewmedia.com."
+    }
+   ],
+   "facts": [
+    "Rocket Money agreed on Dec. 10, 2026 to pay $27.5 million to settle claims by the FTC and five states (Florida, Maryland, North Carolina, Pennsylvania and Utah) that it overstated how much its app saves users and made its paid Premium plan hard to cancel.",
+    "The FTC says canceling Premium on mobile could take as many as 15 screens; the settlement requires cancellation that is at least as easy as signing up.",
+    "Rocket Money advertised average savings of more than $700 a year; according to the complaint, users who joined from May 2020 to May 2025 saved under $200 a year on average, and only 5.6% saved more than $700.",
+    "$25 million is set aside for refunds and $2.5 million goes to the states. The order still needs a federal judge's approval, and a claims administrator will contact eligible customers.",
+    "Rocket Money neither admits nor denies the allegations. It says the case covers legacy issues from its 2021 Truebill acquisition, that it has already changed its practices, and that it has helped users save an estimated $1.3 billion."
+   ],
+   "why": "Apps that promise to save you money are still subscriptions, and they get paid whether you save or not. The only number that matters is what you actually kept after their fee. You can find your recurring charges yourself on your bank or card statement, for free.",
+   "sources": [
+    {
+     "label": "FTC: FTC, States Take Action Against Rocket Money Over Deceptive Savings Claims and Hard-to-Cancel Subscriptions (Dec 10, 2026)",
+     "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions"
+    },
+    {
+     "label": "ConsumerAffairs: Rocket Money agrees to $27.5 million settlement over savings and subscription claims",
+     "url": "https://www.consumeraffairs.com/news/rocket-money-agrees-to-275-million-settlement-over-savings-and-subscription-claims-121426.html"
+    },
+    {
+     "label": "Banking Dive: Rocket Money to pay $27.5M over unwanted subscription allegations",
+     "url": "https://bankingdive.com/news/rocket-money-pay-27-million-unwanted-subscription-allegations-ftc/877204"
+    },
+    {
+     "label": "Money: Rocket Money customers to get $25 million in refunds after FTC settlement",
+     "url": "https://money.com/rocket-money-refunds-ftc-eligibility/"
+    },
+    {
+     "label": "Law Commentary: Rocket Money agrees to $27.5 million settlement over hard-to-cancel subscriptions",
+     "url": "https://www.lawcommentary.com/articles/rocket-money-27-million-ftc-settlement-subscription-cancellation-refunds"
+    },
+    {
+     "label": "PPC Land: Rocket Money agrees to pay $27.5M as FTC says most users saved nothing",
+     "url": "https://ppc.land/rocket-money-agrees-to-pay-27-5m-as-ftc-says-most-users-saved-nothing/"
+    },
+    {
+     "label": "National Mortgage News: Rocket Money deal shows FTC still polices savings claims",
+     "url": "https://www.nationalmortgagenews.com/news/rocket-money-deal-shows-ftc-still-polices-savings-claims"
+    },
+    {
+     "label": "PYMNTS: Rocket Money settles FTC charges of deceptive subscription practices (company statement)",
+     "url": "https://pymnts.com/legal/2026/rocket-money-settles-ftc-charges-of-deceptive-subscription-practices"
+    },
+    {
+     "label": "NBC10 Philadelphia: Rocket Money settles with Pennsylvania, other states, after FTC lawsuit",
+     "url": "https://www.nbcphiladelphia.com/news/local/rocket-money-settles-with-pennsylvania-other-states-after-ftc-lawsuit/4511295/"
+    },
+    {
+     "label": "OpenClassActions: Rocket Money FTC $27.5 million settlement, proposed order filed",
+     "url": "https://openclassactions.com/news/rocket-money-ftc-27-5-million-settlement-subscription-cancellation.php"
+    },
+    {
+     "label": "The College Investor: FTC, five states reach $27.5 million settlement with Rocket Money",
+     "url": "https://thecollegeinvestor.com/94184/rocket-money-ftc-settlement/"
+    }
+   ],
+   "verdict": {
+    "call": "DROP",
+    "text": "Drop any money app that can't show you real savings after its own fee. If you paid Rocket Money, watch for a claims administrator to contact you once a judge approves the deal, and never pay anyone to sign you up for a refund."
+   }
+  },
+  {
+   "number": 4,
    "slug": "ep-04",
    "publish_at": "2026-12-15T10:00:00-08:00",
    "title": "The $6.5 Billion Head Start",
