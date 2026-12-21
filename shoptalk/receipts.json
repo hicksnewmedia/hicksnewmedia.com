@@ -8,6 +8,125 @@
  },
  "episodes": [
   {
+   "ep": "14",
+   "slug": "cloudflare-ai-compute-deal",
+   "publish_at": "2026-12-25T08:00:00-08:00",
+   "title": "Cloudflare signed an $8.6 billion deal with an AI company it won't name. Read the fine print: Cloudflare pays first.",
+   "cover": "/assets/receipts/ep14/cover.webp",
+   "receipts": [
+    {
+     "text": "Cloudflare is 'entering a seven-year agreement for more than $8.6 billion with a leading U.S.-based AI company' (customer not named): a $7.9 billion CPU compute infrastructure contract plus a pool-of-funds expansion of the customer's commitment of more than $750 million for cloud services; more than $1.2 billion average annual contract value.",
+     "source": "Cloudflare press release, Dec 14, 2026 (Form 8-K Exhibit 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm"
+    },
+    {
+     "text": "Full-year fiscal 2026 revenue outlook $2,993.0-2,994.0 million; the update reflects a 'de minimis incremental benefit' from the deal. $1.2B / $2.99B = about 40%.",
+     "source": "Cloudflare press release, Dec 14, 2026; arithmetic",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm"
+    },
+    {
+     "text": "Approximately $2.3 billion of incremental capex: about half in Q4 fiscal 2026, about 40% in the first half of fiscal 2027, the remainder in Q3 fiscal 2027. About 45% of the CPU compute capacity at the end of Q2 fiscal 2027, full deployment by year-end fiscal 2027. Cash, equivalents and available-for-sale securities of $5.1 billion at the end of Q3 fiscal 2026.",
+     "source": "Cloudflare press release, Dec 14, 2026; Form 8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/cloud-20261210.htm"
+    },
+    {
+     "text": "Agreement entered Dec 10, 2026. The customer owes no fees for undelivered services until delivered and accepted, receives fee discounts based on the length of a delivery delay, and may terminate undelivered services if a delay exceeds a specified period. Risk language: Cloudflare has 'limited experience delivering large-scale infrastructure for a single customer'.",
+     "source": "Cloudflare Form 8-K (CPU Compute Infrastructure Agreement)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/cloud-20261210.htm"
+    }
+   ],
+   "links": {
+    "youtube": "https://www.youtube.com/shorts/DJVa8DO_CTA",
+    "tiktok": null
+   }
+  },
+  {
+   "ep": "13",
+   "slug": "azure-storage-outage",
+   "publish_at": "2026-12-23T08:00:00-08:00",
+   "title": "Part of Azure Storage went down across multiple regions. Microsoft's own security scan set it off, and the backup regions were hit too.",
+   "cover": "/assets/receipts/ep13/cover.webp",
+   "receipts": [
+    {
+     "text": "Between 17:20 UTC on 13 December and 04:30 UTC on 14 December 2026 a subset of Azure Storage infrastructure in multiple Azure public cloud regions failed; by 04:30 UTC more than 99.9% of the storage data that had become unavailable was accessible again; 100% of impacted storage was available, and all customer impact mitigated, at 11:55 UTC on 14 December (start to finish 18 h 35 m; 17:20-04:30 = 11 h 10 m; 04:30-11:55 = 7 h 25 m).",
+     "source": "Microsoft Azure status history, Preliminary Post Incident Review, tracking ID YG6T-SK8",
+     "url": "https://azure.status.microsoft/status/history"
+    },
+    {
+     "text": "Failures originated in the host management service (Host Agent): a latent software defect caused it to stop unexpectedly on a subset of servers; the defect was triggered by one of Microsoft's internal, authorized security scans; no evidence of malicious activity or unauthorized access; customer data durability was not at risk.",
+     "source": "Microsoft Azure Preliminary PIR YG6T-SK8",
+     "url": "https://azure.status.microsoft/status/history"
+    },
+    {
+     "text": "The PIR lists 26 impacted services (including Azure Storage, Azure SQL Database, Azure Cosmos DB, Azure Virtual Machines, Azure Kubernetes Service, Azure Key Vault, Microsoft Fabric).",
+     "source": "Microsoft Azure Preliminary PIR YG6T-SK8",
+     "url": "https://azure.status.microsoft/status/history"
+    },
+    {
+     "text": "Microsoft is deploying a permanent fix to the host management service; estimated completion April 2027 (preliminary; a final PIR is to follow).",
+     "source": "Microsoft Azure Preliminary PIR YG6T-SK8",
+     "url": "https://azure.status.microsoft/status/history"
+    },
+    {
+     "text": "Microsoft's 22:37 UTC Dec 13 status update warned customers with geo-redundant storage that their secondary regions were also affected, and said 'An unplanned failover can result in data loss because replication between regions is asynchronous.' MongoDB, Snowflake and Elastic posted Azure-related problems on their own status pages.",
+     "source": "Network World (Gyana Swain), Dec 14, 2026, quoting Microsoft's status update and the companies' status pages; the live status update itself has since been replaced by the PIR, which does not repeat it",
+     "url": "https://networkworld.com/article/4260337/azure-outage-hits-mongodb-snowflake-and-others-as-cloud-redundancy-falls-short.html"
+    }
+   ],
+   "links": {
+    "youtube": "https://www.youtube.com/shorts/Ml90z2_Ir8E",
+    "tiktok": null
+   }
+  },
+  {
+   "ep": "12",
+   "slug": "google-gemini-coppa-1b",
+   "publish_at": "2026-12-21T08:00:00-08:00",
+   "title": "Google will pay a record $1 billion over Gemini and kids. The money isn't the part that changes your kid's screen.",
+   "cover": "/assets/receipts/ep12/cover.webp",
+   "receipts": [
+    {
+     "text": "Google will pay $1 billion; the FTC calls it 'the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule'. Proposed order; the Commission voted 2-0; filed in the U.S. District Court for the Northern District of California; takes effect only if the court approves it.",
+     "source": "Federal Trade Commission press release, Dec 16, 2026",
+     "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+    },
+    {
+     "text": "FTC alleges Google turned on Gemini (and a Gemini-powered feature in Search) by default for children under 13 without clearly notifying parents or obtaining their consent; its April 2025 parental notice mentioned Gemini only obliquely, behind 'show more' buttons; it released Gemini to children in May 2025 without added safeguards; internal testing showed the chatbot would give children information on vaping (and sexual encounters).",
+     "source": "FTC press release, Dec 16, 2026; MediaPost Dec 17, 2026 for the May 2025 rollout",
+     "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+    },
+    {
+     "text": "Proposed order: Google must offer under-13 users a version of Search without chatbot modes; give parents on/off controls for Gemini; give parents and schools a 'Google Search Web mode' control and not charge higher prices or retaliate against those who choose it; delete children's personal information collected through Gemini unless parents consent.",
+     "source": "FTC press release, Dec 16, 2026",
+     "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+    },
+    {
+     "text": "In 2019 Google and YouTube paid a then-record $170 million ($136 million to the FTC, $34 million to New York) over COPPA.",
+     "source": "FTC press release, Sept 4, 2019",
+     "url": "https://www.ftc.gov/news-events/news/press-releases/2019/09/google-youtube-will-pay-record-170-million-alleged-violations-childrens-privacy-law"
+    },
+    {
+     "text": "Dec 2022: Epic Games agreed to a $275 million penalty for violating the COPPA Rule, which the FTC called 'the largest penalty ever obtained for violating an FTC rule' (part of $520 million total with $245 million in refunds). Shown on the chart for completeness; not in the voiceover.",
+     "source": "FTC press release, Dec 19, 2022",
+     "url": "https://www.ftc.gov/news-events/news/press-releases/2022/12/fortnite-video-game-maker-epic-games-pay-more-half-billion-dollars-over-ftc-allegations"
+    },
+    {
+     "text": "Aug 21, 2026: DOJ announced a $400 million COPPA settlement with TikTok and ByteDance: $300 million immediately and $100 million more upon entry of an order vacating the Musical.ly consent decree ('up to $400 million'); DOJ calls it one of the largest COPPA recoveries.",
+     "source": "U.S. Department of Justice, Office of Public Affairs, Aug 21, 2026",
+     "url": "https://www.justice.gov/opa/pr/justice-department-secures-400m-settlement-tiktok-and-bytedance-resolve-childrens-privacy"
+    },
+    {
+     "text": "$1 billion / $170 million = 5.9x ('nearly six times').",
+     "source": "Arithmetic on the two FTC figures above",
+     "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+    }
+   ],
+   "links": {
+    "youtube": "https://www.youtube.com/shorts/D67vRYYQUbo",
+    "tiktok": null
+   }
+  },
+  {
    "ep": "11",
    "slug": "youtube-ai-music-payouts",
    "publish_at": "2026-12-18T08:00:00-08:00",
@@ -310,7 +429,7 @@
    ],
    "links": {
     "youtube": "https://www.youtube.com/shorts/SHHPkUidxY4",
-    "tiktok": "https://www.tiktok.com/@hicksnewmedia/video/7715479694577028365"
+    "tiktok": null
    }
   },
   {
