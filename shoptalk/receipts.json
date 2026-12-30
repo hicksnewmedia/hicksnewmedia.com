@@ -8,6 +8,34 @@
  },
  "episodes": [
   {
+   "ep": "20",
+   "slug": "scylla-cloud-deleted-keys",
+   "publish_at": "2027-01-08T08:00:00-08:00",
+   "title": "Scylla Cloud shut a hacker out and deleted the stolen keys from its server. A day later the hacker came back with keys that still worked.",
+   "cover": "/assets/receipts/ep20/cover.webp",
+   "receipts": [
+    {
+     "text": "Attack window December 16 to 19, 2026 (UTC). Incident declared December 18 at about 09:00. ScyllaDB says it removed every security-group rule the attacker added to its production AWS account within 21 minutes of starting containment. The attacker returned on December 19 with other stolen credentials. All 11 customers with an identified data breach were notified. No evidence of customer data being changed, deleted or encrypted; for a small number of clusters, data left the cluster.",
+     "source": "ScyllaDB, Scylla Cloud security incident (letter, updates and FAQ)",
+     "url": "https://www.scylladb.com/2026/12/19/scylla-cloud-security-incident/"
+    },
+    {
+     "text": "Stolen credentials were removed from Jenkins on December 18. 'The second wave used credentials that had been removed from Jenkins but were still valid at their issuers.' Advice: revoke at the issuer. Entry was a zero-day in an internet-reachable internal build monitor.",
+     "source": "NebuSec incident report (corrected December 26 and 27, 2026)",
+     "url": "https://nebusec.ai/research/scylladb-security-incident/"
+    },
+    {
+     "text": "Neither company has reported customer data access during the December 19 return. Independent report of the return with deleted credentials.",
+     "source": "The Hacker News, December 23, 2026",
+     "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
+    }
+   ],
+   "links": {
+    "youtube": null,
+    "tiktok": null
+   }
+  },
+  {
    "ep": "19",
    "slug": "california-apple-account-age",
    "publish_at": "2027-01-06T08:00:00-08:00",
@@ -36,7 +64,7 @@
     }
    ],
    "links": {
-    "youtube": null,
+    "youtube": "https://www.youtube.com/shorts/Lz5dLsmiSpg",
     "tiktok": null
    }
   },
