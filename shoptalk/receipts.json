@@ -8,6 +8,49 @@
  },
  "episodes": [
   {
+   "ep": "16",
+   "slug": "servicenow-exploited-before-fix",
+   "publish_at": "2026-12-30T08:00:00-08:00",
+   "title": "Attackers used a 9.3-rated ServiceNow flaw before the fix went out. Federal agencies got three days to patch it.",
+   "cover": "/assets/receipts/ep16/cover.webp",
+   "receipts": [
+    {
+     "text": "CVE-2026-138442 is a sandbox escape in the ServiceNow AI Platform that could let an unauthenticated user run arbitrary code; ServiceNow, which issued the record, scores it 9.3 (Critical, CVSS v4.0). Published December 17, 2026. ServiceNow detected 'limited exploitation of this vulnerability prior to remediation' and notified affected customers directly.",
+     "source": "CVE record CVE-2026-138442, assigned by ServiceNow (last updated Dec 23, 2026)",
+     "url": "https://cveawg.mitre.org/api/cve/CVE-2026-138442"
+    },
+    {
+     "text": "CISA added CVE-2026-138442 to its Known Exploited Vulnerabilities catalog on December 22, 2026 with a due date of December 25, 2026 (17 to 22 = 5 days; 22 to 25 = 3 days).",
+     "source": "CISA KEV catalog data",
+     "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
+    },
+    {
+     "text": "CISA says the listing is based on evidence of active exploitation, and that its directive for federal civilian agencies also sets expectations for checking for prior compromise.",
+     "source": "CISA alert, Dec 22, 2026",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "text": "Federal civilian agencies must apply the fixes by December 25, 2026. ServiceNow deployed the fix to hosted instances and gave it to partners and self-hosted customers; it did not say when attacks began, how many organizations were affected, or whether the attacks succeeded.",
+     "source": "The Hacker News, Dec 18, 2026, updated Dec 22",
+     "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+    },
+    {
+     "text": "The July flaw, CVE-2026-6875, is a separate unauthenticated code execution flaw in the same platform, scored 9.5 (CVSS v4.0) and published July 13, 2026.",
+     "source": "CVE record CVE-2026-6875, assigned by ServiceNow",
+     "url": "https://cveawg.mitre.org/api/cve/CVE-2026-6875"
+    },
+    {
+     "text": "CVE-2026-6875 was reported to ServiceNow in early April 2026 and a security update was pushed to hosted instances the next day; self-hosted patches followed in June; exploitation in the wild was reported in mid-July, after the July 13 disclosure. ServiceNow said it had not seen evidence that the activity involved instances it hosts.",
+     "source": "Help Net Security, July 20, 2026",
+     "url": "https://www.helpnetsecurity.com/2026/07/20/servicenow-cve-2026-6875/"
+    }
+   ],
+   "links": {
+    "youtube": null,
+    "tiktok": null
+   }
+  },
+  {
    "ep": "15",
    "slug": "ai-chip-export-bill",
    "publish_at": "2026-12-28T08:00:00-08:00",
