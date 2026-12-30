@@ -71,6 +71,94 @@
  ],
  "episodes": [
   {
+   "number": 6,
+   "slug": "ep-06",
+   "publish_at": "2026-12-29T10:00:00-08:00",
+   "title": "The Permission Slip",
+   "dek": "Congress voted 331-0 to keep Nvidia's best AI chips out of China; it becomes law New Year's Day, unsigned. Nvidia already planned for zero.",
+   "beat": "AI & Chips",
+   "tiles": [
+    {
+     "src": "/assets/shoptalk/ep06/tile-01.webp",
+     "alt": "Dre stands in the middle of the barbershop holding his phone up high with a stunned grin while Keys, seated in a barber chair with her stickered laptop on her knees, looks up at him with one eyebrow raised. Dre: Congress just voted 331 to 0. Three thirty-one to NOTHING. On a tech bill! Keys: On AI chips. The top-shelf ones can't go to China anymore. By law. Title: The Permission Slip."
+    },
+    {
+     "src": "/assets/shoptalk/ep06/tile-02.webp",
+     "alt": "Scoop stands by the big front window with his tablet in one hand and the other palm open, explaining calmly, while Dre leans in from the side with his eyebrows up and his phone lowered. Scoop: Senate said yes Sunday. House said yes Monday, 331 to 0. The President said he'd sign it. Three days later he said he won't. Dre: So it's dead?"
+    },
+    {
+     "src": "/assets/shoptalk/ep06/tile-03.webp",
+     "alt": "Keys sits at the counter with her laptop turned toward Dre, its screen glowing with an abstract timeline graphic, while Dre stands beside her scratching his head and squinting. Keys: Nope. No veto, no signature. Sit on a bill for ten days and it's law anyway. New Year's Day. Dre: You can become law by... doing nothing?"
+    },
+    {
+     "src": "/assets/shoptalk/ep06/tile-04.webp",
+     "alt": "Unc stands behind a barber chair holding his silver clippers and peers skeptically over his reading glasses while Scoop, tablet at his side, answers with a knowing half-smile and one finger raised. Unc: Follow the money. What's this cost Nvidia? Scoop: Less than you'd think. $11 billion of a $115.8 billion quarter. And their own forecast already says zero."
+    },
+    {
+     "src": "/assets/shoptalk/ep06/tile-05.webp",
+     "alt": "Unc leans on the back of a worn vintage barber chair and gazes toward the front window with a wistful, remembering look while Dre, on the waiting bench, slowly lowers his phone as the point sinks in. Unc: In '93 the base down the road kept my chairs full. Then the government closed the base. Never budgeted a permission slip again. Dre: ...So Nvidia planned like that slip was already gone."
+    },
+    {
+     "src": "/assets/shoptalk/ep06/tile-06.webp",
+     "alt": "Dre gestures big with both hands while Miss Pearl, seated in a barber chair with a folded newspaper in her lap, looks at him over her cat-eye glasses with a dry smile and Scoop chuckles beside them with his tablet under his arm. Dre: So if the government says yes, I can count that money? Miss Pearl: Baby, sit down. A permission slip ain't a paycheck. It's a maybe with a stamp. Scoop: No hype. Just the facts."
+    },
+    {
+     "src": "/assets/shoptalk/ep06/tile-07.webp",
+     "alt": "SHOP TALK end card with Scoop's portrait and the cast. Sources and the full breakdown at hicksnewmedia.com/shoptalk. Shop the merch at merch.hicksnewmedia.com."
+    }
+   ],
+   "facts": [
+    "The Senate passed the Export Controls Modernization Act of 2026 by unanimous consent on Dec. 20, 2026, and the House passed it 331-0 on Dec. 21.",
+    "On Dec. 24 the President told NBC News he would sign it; on Dec. 27 he said he would not sign it but would let it become law without his signature. A bill left unsigned and unvetoed becomes law after 10 days, Sundays excepted, and reports put the date at Jan. 1, 2027.",
+    "The law bars the Commerce Department from licensing restricted chips, including Nvidia's Blackwell class, to companies in China. Less powerful chips such as the H200 can still be licensed, but Congress gets at least 15 days' notice and shipments to China may not exceed 50% of those to U.S. customers.",
+    "Nvidia's latest 10-Q puts China, including Hong Kong, at $11.05 billion of $115.8 billion in revenue for the quarter ended Oct. 25, 2026. Its fourth-quarter outlook assumes no data center compute revenue from China, it took a $0.4 billion charge on H200 inventory it could not sell, and it said in November it is no longer shipping H200s there.",
+    "Maximum civil penalties for export-control violations rise from $300,000 to $1.2 million, or four times the transaction value, whichever is greater. Not financial advice."
+   ],
+   "why": "A license is permission, and permission can be taken back by the people who gave it. Nvidia's China business needed Washington to grant licenses and Beijing to allow purchases, and now Congress has written the limits into law without the President's signature. Nvidia's own answer was to forecast China at zero. If a market can disappear by a vote, plan as if it already has.",
+   "sources": [
+    {
+     "label": "AP via KSAT: Trump says he won't sign chips export control bill but it can become law without him (Dec 27, 2026)",
+     "url": "https://www.ksat.com/news/politics/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him/"
+    },
+    {
+     "label": "ABC News: Trump says he won't sign chip export control bill but will let it become law (Dec 27, 2026)",
+     "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+    },
+    {
+     "label": "Axios: Trump says he'll sign the chip export bill (Dec 24, 2026)",
+     "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+    },
+    {
+     "label": "Kharon: Congress just passed significant new export-control legislation (Dec 22, 2026)",
+     "url": "https://www.kharon.com/brief/chip-export-controls-congress-trump-china"
+    },
+    {
+     "label": "Greenberg Traurig: U.S. Congress passes sweeping Export Controls Modernization Act of 2026 (Dec 2026)",
+     "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters"
+    },
+    {
+     "label": "Baker McKenzie: The Export Controls Modernization Act passes Congress (Dec 2026)",
+     "url": "https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/"
+    },
+    {
+     "label": "International Business Times: Nvidia's Blackwell sales to China face a ban from Jan. 1 (Dec 28, 2026)",
+     "url": "https://www.ibtimes.com/trump-semiconductor-export-controls-nvidia-chips-china-3811334"
+    },
+    {
+     "label": "Manufacturing Dive: Congress passes bill that tightens chip export controls (Dec 22, 2026)",
+     "url": "https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/"
+    },
+    {
+     "label": "Nvidia Form 10-Q for the quarter ended Oct 25, 2026 (China revenue, H200 charge)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+    },
+    {
+     "label": "Nvidia CFO commentary, Q3 fiscal 2027 (8-K exhibit, Nov 2026): outlook assumes no Data Center compute revenue from China",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27cfocommentary.htm"
+    }
+   ]
+  },
+  {
    "number": 5,
    "slug": "wknd-05",
    "edition": "weekend",
