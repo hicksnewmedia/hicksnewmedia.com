@@ -8,6 +8,39 @@
  },
  "episodes": [
   {
+   "ep": "18",
+   "slug": "apple-ios-27-3-1-exploited",
+   "publish_at": "2027-01-04T08:00:00-08:00",
+   "title": "Apple says an iPhone backup flaw may have been used against specific people. The fix is iOS 27.3.1, for iPhone 11 and newer.",
+   "cover": "/assets/receipts/ep18/cover.webp",
+   "receipts": [
+    {
+     "text": "iOS 27.3.1 and iPadOS 27.3.1 were released December 21, 2026 for iPhone 11 and later. CVE-2026-145459 is in MobileBackup: processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that it may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.",
+     "source": "Apple, About the security content of iOS 27.3.1 and iPadOS 27.3.1",
+     "url": "https://support.apple.com/en-us/150281"
+    },
+    {
+     "text": "iPhone XS, XS Max and XR got a separate update the same day (iOS 18.7.13). Its security notes list one fix, CVE-2026-114015 in boringssl. CVE-2026-145459 and MobileBackup are not mentioned.",
+     "source": "Apple, security content document 150283",
+     "url": "https://support.apple.com/en-us/150283"
+    },
+    {
+     "text": "CISA added CVE-2026-145459 to its Known Exploited Vulnerabilities catalog on December 22, 2026 with a due date of December 25, 2026 for federal civilian agencies. Computed: 3 days.",
+     "source": "CISA Known Exploited Vulnerabilities catalog data",
+     "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
+    },
+    {
+     "text": "Apple has not said who was targeted, whether spyware was involved, or whether the flaw affects older iPhones.",
+     "source": "Malwarebytes, December 23, 2026",
+     "url": "https://malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update"
+    }
+   ],
+   "links": {
+    "youtube": null,
+    "tiktok": null
+   }
+  },
+  {
    "ep": "17",
    "slug": "meta-glasses-dutch-ban",
    "publish_at": "2027-01-01T08:00:00-08:00",
