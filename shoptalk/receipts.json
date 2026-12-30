@@ -8,6 +8,49 @@
  },
  "episodes": [
   {
+   "ep": "17",
+   "slug": "meta-glasses-dutch-ban",
+   "publish_at": "2027-01-01T08:00:00-08:00",
+   "title": "A Dutch court ordered Meta to stop selling its smart glasses in the Netherlands, with a penalty of \u20ac100,000 a day. The pairs already sold keep working.",
+   "cover": "/assets/receipts/ep17/cover.webp",
+   "receipts": [
+    {
+     "text": "Interim judgment of December 24, 2026: Meta (MPT Ltd) is barred with immediate effect from offering the Meta glasses in the Netherlands (5.1). Non-compliance costs \u20ac100,000 a day from January 18, 2027, up to a maximum of \u20ac10,000,000 (5.3). Computed: \u20ac10,000,000 / \u20ac100,000 = 100 days of breach.",
+     "source": "Amsterdam District Court, ECLI:NL:RBAMS:2026:12601, sections 5.1 and 5.3 (text as carried by zoekrechtspraak.nl)",
+     "url": "https://www.zoekrechtspraak.nl/uitspraak/ECLI:NL:RBAMS:2026:12601"
+    },
+    {
+     "text": "The court did not find it plausible that the LED is effective in alerting bystanders (4.31, 4.37). The LED stays off when images are captured to answer questions put to Meta AI (2.8).",
+     "source": "Amsterdam District Court, ECLI:NL:RBAMS:2026:12601, sections 2.8, 4.31 and 4.37",
+     "url": "https://www.zoekrechtspraak.nl/uitspraak/ECLI:NL:RBAMS:2026:12601"
+    },
+    {
+     "text": "The court rejected the request by Offlimits and The Firewall to change functionality on glasses already sold: they had not shown that Meta would be able to do so, or that it may interfere with other people's property (4.48).",
+     "source": "Amsterdam District Court, ECLI:NL:RBAMS:2026:12601, section 4.48",
+     "url": "https://www.zoekrechtspraak.nl/uitspraak/ECLI:NL:RBAMS:2026:12601"
+    },
+    {
+     "text": "The court cited the glasses' discreet design and ineffective recording light, which enable covert filming. Penalties are \u20ac100,000 a day from January 18, capped at \u20ac10 million. Meta disagrees, says the decision rests on a wrong understanding of its products, and will appeal.",
+     "source": "CNBC, December 24, 2026",
+     "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
+    },
+    {
+     "text": "Second report of the immediate sales ban, the \u20ac100,000 daily penalty from January 18 and the \u20ac10 million maximum. Meta says the ruling rests on an incorrect assessment of how its products and privacy protections work, and has vowed to appeal.",
+     "source": "PBS NewsHour, December 24, 2026",
+     "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+    },
+    {
+     "text": "The judgment is enforceable pending appeal, so the ban stays in force if Meta appeals. The daily penalty requires the judgment to be served on Meta.",
+     "source": "The Firewall (one of the claimants)",
+     "url": "https://www.thefirewall.eu/artikelen/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
+    }
+   ],
+   "links": {
+    "youtube": null,
+    "tiktok": null
+   }
+  },
+  {
    "ep": "16",
    "slug": "servicenow-exploited-before-fix",
    "publish_at": "2026-12-30T08:00:00-08:00",
@@ -46,7 +89,7 @@
     }
    ],
    "links": {
-    "youtube": null,
+    "youtube": "https://www.youtube.com/shorts/rxB3Ww2_9no",
     "tiktok": null
    }
   },
