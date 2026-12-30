@@ -72,6 +72,107 @@
  "episodes": [
   {
    "number": 5,
+   "slug": "wknd-05",
+   "edition": "weekend",
+   "publish_at": "2026-12-26T09:00:00-08:00",
+   "title": "Is That Thing On?",
+   "dek": "A Dutch court just banned Meta's camera glasses over a recording light nobody can see. Cop, wait, or drop the year's hottest gift?",
+   "beat": "Wearables & smart home",
+   "tiles": [
+    {
+     "src": "/assets/shoptalk/wknd05/tile-01.webp",
+     "alt": "Dre strides through the shop door grinning in brand-new chunky black smart sunglasses, a red gift ribbon still on his wrist, while Unc stands at the barber chair with his clippers paused and one eyebrow raised. Dre: Christmas came through! Camera, AI, the whole thing. Unc: Young man... is that thing on? Title: Is That Thing On?"
+    },
+    {
+     "src": "/assets/shoptalk/wknd05/tile-02.webp",
+     "alt": "Scoop stands beside the barber chair with his tablet, jerking a thumb toward the window, while Dre sits under the cape in his new sunglasses, mouth open in disbelief. Scoop: Two days ago a Dutch court pulled those off every shelf in the country. Dre: For what?! Fact: Dec 24, 2026: the Amsterdam District Court ordered Meta to stop selling its camera glasses in the Netherlands at once. Fines of €100,000 a day start Jan 18, 2027, capped at €10 million. Meta says it will appeal."
+    },
+    {
+     "src": "/assets/shoptalk/wknd05/tile-03.webp",
+     "alt": "Keys, on the waiting bench with her sticker-covered laptop, has lifted the sunglasses off Dre's face and squints at the tiny dot on the corner of the frame, while Dre leans back awkwardly, phone in hand. Keys: Show me the specs. This little light is supposed to warn the room. Regulators tested it: barely visible. Dre: It's... right there, though? Fact: Nov 2026: the Dutch privacy regulator tested six AI camera glasses and advised against buying any; on almost all, the recording light was barely visible. When Meta AI answers a question about what's in view, the light stays off."
+    },
+    {
+     "src": "/assets/shoptalk/wknd05/tile-04.webp",
+     "alt": "Unc leans on an empty barber chair, clippers in hand, rubbing his thumb and fingers together in the money gesture, while Scoop stands beside him with his tablet under his arm, one finger raised. Unc: Follow the money. Seven million pairs last year. You bought the glasses. They got the footage. Scoop: You can opt out of the AI training now. It's buried in the settings. Fact: Meta sold more than 7 million pairs of its AI glasses in 2025. Since Sept 2026 you can opt out of your camera footage training Meta's AI; your voice clips still train it unless you delete them."
+    },
+    {
+     "src": "/assets/shoptalk/wknd05/tile-05.webp",
+     "alt": "Miss Pearl holds her newspaper straight up in front of her face like a shield, only her silver curls and cat-eye glasses peeking over the top, while Dre stands in front of her with both palms out, protesting. Dre: Miss Pearl! It's not even recording! Miss Pearl: Prove it, baby. Fact: Here, nothing changed: Ray-Ban Meta Gen 2 from $379, Oakley Meta Vanguard $499, Meta Ray-Ban Display $799. The court left pairs already sold alone: no recall, no refund, no remote switch-off. The wearer answers for what they record."
+    },
+    {
+     "src": "/assets/shoptalk/wknd05/tile-06.webp",
+     "alt": "Miss Pearl lowers her newspaper and looks over her cat-eye glasses at Dre, who grins sheepishly, rubs his neck and folds the sunglasses into his hoodie pocket. Miss Pearl: Baby, sit down. If the room can't tell it's on, you don't wear it in the room. Dre: Yes ma'am. Fact: Wait on camera glasses until a recording light anyone can see ships. Already own a pair? Opt out of AI training, delete the voice clips, and take them off wherever people expect privacy."
+    },
+    {
+     "src": "/assets/shoptalk/wknd05/tile-07.webp",
+     "alt": "SHOP TALK Weekend Edition end card with Scoop's portrait and the cast. The tech in your hands, from the barbershop. Sources and the full breakdown at hicksnewmedia.com/shoptalk. New every Saturday. Shop the merch at merch.hicksnewmedia.com."
+    }
+   ],
+   "facts": [
+    "On Dec. 24, 2026, the Amsterdam District Court ordered Meta to stop selling its camera-equipped smart glasses (Meta, Ray-Ban and Oakley models) in the Netherlands with immediate effect, in two urgent cases brought by Offlimits, The Firewall and the Consumentenbond.",
+    "If Meta does not comply, fines of 100,000 euros (about $107,000) a day start on Jan. 18, 2027, capped at 10 million euros per order. Meta says it fundamentally disagrees, that the glasses comply with EU privacy law, and that it will appeal; the ruling stays in force during the appeal.",
+    "The court also barred Meta from processing recordings traceable to people living in the Netherlands, including for training AI models, without a valid legal basis.",
+    "The judge was not persuaded that the small recording light warns bystanders: the Dutch privacy regulator tested six AI camera glasses in November 2026, found the lights barely visible on almost all of them, and advised consumers against buying any. When Meta AI answers a question about what the camera sees, images are captured and the light stays off.",
+    "Glasses already sold are untouched: no recall, no refund, no remote switch-off. In the U.S. nothing has changed: Ray-Ban Meta Gen 2 starts at $379, Oakley Meta Vanguard at $499 and Meta Ray-Ban Display at $799. Meta sold more than 7 million pairs in 2025, and since September 2026 owners can opt out of camera footage being used to train Meta's AI."
+   ],
+   "why": "The hottest gift of the year is a camera that a court says the people around you cannot see working. That is not a Netherlands problem; the same hardware is in the box under your tree. Until the light is one anyone can notice, the privacy of everyone in the room rides on the wearer's manners, and the law says the wearer answers for it.",
+   "sources": [
+    {
+     "label": "AP via ABC News: Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns (Dec 24, 2026)",
+     "url": "https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747"
+    },
+    {
+     "label": "Al Jazeera: Dutch court orders Meta to halt sales of smart glasses over privacy fears (Dec 24, 2026)",
+     "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+    },
+    {
+     "label": "PPC Land: Dutch court bans sale of Meta's camera glasses, the little light fell short (reads the two judgments, ECLI:NL:RBAMS:2026:12601 and 12602)",
+     "url": "https://ppc.land/dutch-court-bans-sale-of-metas-camera-glasses-the-little-light-fell-short/"
+    },
+    {
+     "label": "The Firewall: Offlimits and The Firewall win, judge bans Meta glasses effective immediately (Dec 24, 2026)",
+     "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
+    },
+    {
+     "label": "ITdaily: Dutch data watchdog advises against AI camera glasses after test (Nov 2026)",
+     "url": "https://itdaily.com/news/security/ai-camera-glasses-data-watchdog-advises-against/"
+    },
+    {
+     "label": "PetaPixel: Dutch watchdog says smart glasses that record people are unsafe (Nov 23, 2026)",
+     "url": "https://petapixel.com/2026/11/23/dutch-watchdog-says-smart-glasses-that-record-people-are-unsafe/"
+    },
+    {
+     "label": "Biometric Update: Meta's smart glasses privacy defense falters when AI can use camera without recording light (Sept 14, 2026)",
+     "url": "https://www.biometricupdate.com/202609/metas-smart-glasses-privacy-defense-falters-when-ai-can-use-camera-without-recording-light"
+    },
+    {
+     "label": "Engadget: Meta will stop training its AI on visual data from its smart glasses, if you opt out (Sept 23, 2026)",
+     "url": "https://www.engadget.com/2267227/meta-will-stop-training-its-ai-on-visual-data-from-its-smart-glasses-if-you-opt-out/"
+    },
+    {
+     "label": "heise: Meta sold seven million smart glasses in 2025 (EssilorLuxottica annual report)",
+     "url": "https://heise.de/-11173680"
+    },
+    {
+     "label": "Meta: Ray-Ban Meta (Gen 2) available now, starting at $379",
+     "url": "https://www.meta.com/blog/ray-ban-meta-gen-2-now-available-ai-glasses-extended-battery-life-3k-video/"
+    },
+    {
+     "label": "Engadget: Everything Meta announced at Connect 2025 (Gen 2 $379, Oakley Vanguard $499, Ray-Ban Display $799)",
+     "url": "https://www.engadget.com/wearables/everything-meta-announced-at-connect-2025-second-gen-ray-ban-meta-oakley-meta-vanguard-and-meta-ray-ban-display-100007120.html"
+    },
+    {
+     "label": "GSMArena: Meta unveils Ray-Ban Display ($799) and Ray-Ban Meta Gen 2 ($379)",
+     "url": "https://www.gsmarena.com/meta_rayban_display_and_rayban_meta_gen_2_smart_glasses_debut-news-69560.php"
+    }
+   ],
+   "verdict": {
+    "call": "WAIT",
+    "text": "Wait on camera glasses until a recording light anyone can see ships, and see how Meta's appeal lands. If you already own a pair, go into the settings and opt out of AI training, delete the saved voice clips, and take them off in gyms, schools, bathrooms, clinics and anywhere else people expect privacy."
+   }
+  },
+  {
+   "number": 5,
    "slug": "ep-05",
    "publish_at": "2026-12-22T10:00:00-08:00",
    "title": "The Mystery Customer",
