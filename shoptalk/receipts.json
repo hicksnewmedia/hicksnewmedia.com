@@ -8,6 +8,39 @@
  },
  "episodes": [
   {
+   "ep": "19",
+   "slug": "california-apple-account-age",
+   "publish_at": "2027-01-06T08:00:00-08:00",
+   "title": "California users under 18 need a parent to open a new Apple Account starting January 1. The bigger change is what apps can no longer claim.",
+   "cover": "/assets/receipts/ep19/cover.webp",
+   "receipts": [
+    {
+     "text": "Beginning January 1, 2027, Apple will require all new Apple Accounts for users under 18 in California to have their age confirmed by a parent or guardian. Developers get an age category, not the birthdate, automatically for accounts created on or after that date.",
+     "source": "Apple Developer, age assurance",
+     "url": "https://developer.apple.com/support/age-assurance/"
+    },
+    {
+     "text": "AB 1043 is operative January 1, 2027. The four categories are under 13; at least 13 and under 16; at least 16 and under 18; at least 18. Civil penalties are up to $2,500 per affected child per negligent violation and up to $7,500 per affected child per intentional violation, enforced by the Attorney General.",
+     "source": "California Assembly Bill 1043, Chapter 675, Statutes of 2025 (copy of the chaptered text)",
+     "url": "https://media.reclaimthenet.org/docs/california-ab-1043-digital-age-assurance-act-2025.pdf"
+    },
+    {
+     "text": "As amended by AB 1856: where a device was set up before January 1, 2027, the operating system provider must offer an age interface before July 1, 2027 (1798.502). A developer that receives a signal is deemed to have actual knowledge of the user's age range (1798.501(d)(2)(A)), with exceptions.",
+     "source": "California Assembly Bill 1856, Chapter 184, Statutes of 2026 (chaptered text on LegiScan)",
+     "url": "https://legiscan.com/CA/text/AB1856/id/3458545"
+    },
+    {
+     "text": "Second report of Apple's California change and the paused rollout in Alabama.",
+     "source": "9to5Mac, December 23, 2026",
+     "url": "https://9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused/"
+    }
+   ],
+   "links": {
+    "youtube": null,
+    "tiktok": null
+   }
+  },
+  {
    "ep": "18",
    "slug": "apple-ios-27-3-1-exploited",
    "publish_at": "2027-01-04T08:00:00-08:00",
@@ -36,7 +69,7 @@
     }
    ],
    "links": {
-    "youtube": null,
+    "youtube": "https://www.youtube.com/shorts/ZwRoGc0ZvtY",
     "tiktok": null
    }
   },
