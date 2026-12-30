@@ -8,6 +8,59 @@
  },
  "episodes": [
   {
+   "ep": "15",
+   "slug": "ai-chip-export-bill",
+   "publish_at": "2026-12-28T08:00:00-08:00",
+   "title": "The House voted 331 to 0 to keep America's top AI chips out of China. The bill still leaves a door open for the next chips down.",
+   "cover": "/assets/receipts/ep15/cover.webp",
+   "receipts": [
+    {
+     "text": "House roll call 382, December 21, 2026, on the motion to suspend the rules and pass S. 6088 (Export Controls Modernization Act): 331 yeas (166 Republicans, 165 Democrats), 0 nays, 101 not voting. Passed.",
+     "source": "Office of the Clerk, U.S. House of Representatives",
+     "url": "https://clerk.house.gov/Votes/2026382"
+    },
+    {
+     "text": "The Senate passed the bill unanimously on Sunday, December 20, 2026. Restricted chips include Nvidia's Blackwell; covered chips include Nvidia's H200. Commerce may not license restricted chips to companies inside China, and may license covered chips after giving Congress 15 days' notice.",
+     "source": "ABC News, Dec 21, 2026",
+     "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+    },
+    {
+     "text": "Bill text, section 1758A: the Under Secretary 'shall deny all licenses' for restricted integrated circuits to entities in a country of concern; covered circuits need a license, with the application submitted to Congress at least 15 days before approval, plus certifications, including that aggregate shipments of the circuit to China and Macau are no more than 50 percent of total shipments of that circuit to U.S. end users. Restricted means total processing performance of 21,000 or more, or total DRAM bandwidth of 6,500 GB/s or more.",
+     "source": "S. 6088, engrossed in Senate, U.S. Government Publishing Office",
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/html/BILLS-119s6088es.htm"
+    },
+    {
+     "text": "A second reading of the bill describes the same denial rule for restricted circuits, 15-day notice and 50% cap relative to shipments to U.S. end-use customers.",
+     "source": "International Trade Insights, December 2026",
+     "url": "https://www.internationaltradeinsights.com/2026/12/congress-unanimously-passes-comprehensive-export-controls-modernization-act/"
+    },
+    {
+     "text": "On Sunday, December 27, 2026, Trump posted that he will not sign the bill but will let it become law without his signature: 'I will allow this misguided Legislation to move forward, but will not sign it.' That reversed what he told reporters on December 24, when he said he would sign it.",
+     "source": "ABC News, Dec 27, 2026",
+     "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+    },
+    {
+     "text": "Trump said he is refusing to sign the bill 'because it is not necessary, and does serious damage to our relationship with China.' A bill becomes law automatically if the president neither signs nor vetoes it within 10 days of receiving it.",
+     "source": "CNBC, Dec 27, 2026, updated Dec 28",
+     "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+    },
+    {
+     "text": "Congress sent the bill to Trump on December 21, 2026. If he doesn't act by January 1, 2027, it becomes law automatically. He will not veto it.",
+     "source": "NBC News, Dec 27, 2026",
+     "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+    },
+    {
+     "text": "On Monday, December 28, 2026, after Trump's reversal, China's Foreign Ministry said: 'China will take resolute countermeasures if it is implemented.' This report puts the date the bill becomes law at January 2.",
+     "source": "Asia Times, Dec 29, 2026",
+     "url": "https://asiatimes.com/2026/12/china-eyes-payback-for-us-chip-bill-without-breaking-trade-truce/"
+    }
+   ],
+   "links": {
+    "youtube": null,
+    "tiktok": null
+   }
+  },
+  {
    "ep": "14",
    "slug": "cloudflare-ai-compute-deal",
    "publish_at": "2026-12-25T08:00:00-08:00",
