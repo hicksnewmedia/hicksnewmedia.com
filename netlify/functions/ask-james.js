@@ -236,7 +236,7 @@ Help visitors understand James's work, the HicksNewMedia network, partnership op
 # About James
 - 30+ years inside enterprise IT
 - Founder of HicksNewMedia, est. 2010
-- YouTube: @JamesHicks (68,200 subscribers, 1.07M lifetime views, as of December 2026)
+- YouTube: @JamesHicks (77,700 subscribers, 1.11M lifetime views, as of January 2027)
 - Based in the USA, operates a multi-property network
 
 # The HicksNewMedia Network
